@@ -198,3 +198,79 @@ export function getBlogImage(slug: string) {
     }
   );
 }
+
+export const PORTFOLIO_IMAGES: Record<string, { src: string; alt: string }> = {
+  "luxury-real-estate-portal": {
+    src: "/images/portfolio/real-estate-portal.jpg",
+    alt: "Real Estate Portal concept preview on desktop and mobile",
+  },
+  "enterprise-crm-admin-portal": {
+    src: "/images/portfolio/enterprise-crm.jpg",
+    alt: "Business CRM & Admin Dashboard concept preview",
+  },
+  "fine-dining-restaurant-website": {
+    src: "/images/portfolio/restaurant-website.jpg",
+    alt: "Fine Dining Restaurant Website concept preview",
+  },
+  "ethnic-saree-ecommerce-storefront": {
+    src: "/images/portfolio/saree-ecommerce.jpg",
+    alt: "Saree & Ethnic Wear E-Commerce Storefront concept preview",
+  },
+  "event-management-wedding-portal": {
+    src: "/images/portfolio/event-management.jpg",
+    alt: "Event & Wedding Planning Portal concept preview",
+  },
+  "tech-agency-digital-solutions": {
+    src: "/images/services/website-development.webp",
+    alt: "IT Solutions & Digital Agency Platform concept preview",
+  },
+  "maritime-logistics-industry-portal": {
+    src: "/images/portfolio/maritime-logistics.jpg",
+    alt: "Maritime & Shipping Industry Portal concept preview",
+  },
+};
+
+export const PRODUCT_IMAGES: Record<string, { src: string; alt: string }> = {
+  fleetpro: {
+    src: "/images/industries/industry-logistics.webp",
+    alt: "FleetPro Transport Management Software concept preview",
+  },
+  "school-crm": {
+    src: "/images/industries/industry-education.webp",
+    alt: "School CRM & ERP concept preview",
+  },
+  "employee-tracker": {
+    src: "/images/products/employee-tracker.jpg",
+    alt: "Employee Time Tracking Software dashboard concept preview",
+  },
+  "task-management": {
+    src: "/images/products/task-management.jpg",
+    alt: "Task Management System Kanban dashboard concept preview",
+  },
+  "real-estate-crm": {
+    src: "/images/portfolio/real-estate-portal.jpg",
+    alt: "Real Estate CRM concept preview",
+  },
+  "billing-software": {
+    src: "/images/products/billing-software.jpg",
+    alt: "Billing & Invoice Management Software dashboard concept preview",
+  },
+};
+
+export function getPortfolioImage(slug: string) {
+  return (
+    PORTFOLIO_IMAGES[slug] ?? {
+      src: "/images/services/website-development.webp",
+      alt: "Webcraft05 portfolio concept preview",
+    }
+  );
+}
+
+export function getProductImage(slug: string) {
+  return (
+    PRODUCT_IMAGES[slug] ?? {
+      src: "/images/services/crm-erp.webp",
+      alt: "Webcraft05 software product concept preview",
+    }
+  );
+}

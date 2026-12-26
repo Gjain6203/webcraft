@@ -1,7 +1,8 @@
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
-import { getProjectBySlug, projects } from "@/data";
+import { getPortfolioImage, getProjectBySlug, projects } from "@/data";
 import { buildMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 
@@ -22,6 +23,7 @@ export async function generateMetadata({ params }: Props) {
     title: project.title,
     description: project.summary,
     path: `/portfolio/${project.slug}`,
+    image: getPortfolioImage(project.slug).src,
   });
 }
 
@@ -39,14 +41,29 @@ export default async function ProjectDetailPage({ params }: Props) {
         ]}
       />
 
-      <div className="space-y-4">
-        <span className="text-sm font-semibold text-sky-400">
-          {project.category} • {project.year}
-        </span>
-        <h1 className="font-display text-3xl font-bold text-white sm:text-5xl">
-          {project.title}
-        </h1>
-        <p className="text-lg text-slate-300">{project.summary}</p>
+      <div className="grid items-center gap-8 lg:grid-cols-12">
+        <div className="space-y-4 lg:col-span-6">
+          <span className="text-sm font-semibold text-[#38BDF8]">
+            {project.category} • {project.year}
+          </span>
+          <h1 className="font-display text-3xl font-bold text-[#F8FAFC] sm:text-5xl">
+            {project.title}
+          </h1>
+          <p className="text-lg text-[#A1ADBE]">{project.summary}</p>
+        </div>
+        <div className="relative aspect-video w-full overflow-hidden rounded-2xl border border-[#243044] bg-[#060B16] lg:col-span-6">
+          <Image
+            src={getPortfolioImage(project.slug).src}
+            alt={getPortfolioImage(project.slug).alt}
+            fill
+            sizes="(max-width: 1024px) 100vw, 560px"
+            className="object-cover"
+            priority
+          />
+          <span className="absolute left-3 top-3 rounded-md bg-[#060B16]/85 px-2 py-0.5 text-[10px] font-medium text-[#A1ADBE]">
+            Concept Preview
+          </span>
+        </div>
       </div>
 
       <div className="mt-10 grid gap-8 md:grid-cols-2">

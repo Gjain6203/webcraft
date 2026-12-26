@@ -25,6 +25,7 @@ export async function generateMetadata({ params }: Props) {
     description: service.seo.description,
     path: `/services/${service.slug}`,
     keywords: service.seo.keywords,
+    image: getServiceImage(service.slug).src,
   });
 }
 

@@ -10,7 +10,13 @@ export const metadata = buildMetadata({
   path: "/consultation",
 });
 
-export default function ConsultationPage() {
+export default async function ConsultationPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ product?: string }>;
+}) {
+  const params = await searchParams;
+
   return (
     <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:px-8">
       <Breadcrumbs items={[{ label: "Free Consultation", href: "/consultation" }]} />
@@ -27,6 +33,11 @@ export default function ConsultationPage() {
       <NetlifyForm
         formName="consultation-request"
         submitLabel="Book Free Consultation"
+        initialValues={
+          params.product
+            ? { message: `Requesting a demo for: ${params.product}` }
+            : {}
+        }
         fields={[
           { name: "name", label: "Full Name", type: "text", required: true, placeholder: "Your name" },
           { name: "email", label: "Email Address", type: "email", required: true, placeholder: "you@company.com" },

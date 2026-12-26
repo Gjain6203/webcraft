@@ -56,7 +56,12 @@ export function VideoShowcase({
           <div className="absolute inset-0 flex items-center justify-center bg-[#060B16]/25">
             <button
               type="button"
-              onClick={() => setPlaying(true)}
+              onClick={() => {
+                document.querySelectorAll("video").forEach((v) => {
+                  if (!v.paused) v.pause();
+                });
+                setPlaying(true);
+              }}
               aria-label={playLabel}
               className="inline-flex items-center gap-2 rounded-full border border-[#F8FAFC]/30 bg-[#060B16]/85 px-5 py-3 text-sm font-semibold text-[#F8FAFC] shadow-xl backdrop-blur-sm transition-transform hover:scale-105 hover:border-[#FF9D24] hover:text-[#FF9D24] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]"
             >

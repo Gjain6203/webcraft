@@ -26,6 +26,7 @@ export async function generateMetadata({ params }: Props) {
     type: "article",
     publishedTime: post.publishedAt,
     keywords: post.tags,
+    image: getBlogImage(post.slug).src,
   });
 }
 

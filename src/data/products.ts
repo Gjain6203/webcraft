@@ -34,7 +34,7 @@ export const softwareProducts: SoftwareProduct[] = [
       "Client Management",
       "Branch Reports",
     ],
-    platforms: ["Web App (Next.js)", "Cloud / VPS", "Mobile-Responsive"],
+    platforms: ["Flutter (Android & iOS)", "Node.js + Express", "MySQL", "Web Admin"],
   },
   {
     id: "school-crm",

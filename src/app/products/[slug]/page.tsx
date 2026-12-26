@@ -1,7 +1,8 @@
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
-import { SITE_URL, getProductBySlug, softwareProducts } from "@/data";
+import { SITE_URL, getProductBySlug, getProductImage, softwareProducts } from "@/data";
 import { buildMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -23,6 +24,7 @@ export async function generateMetadata({ params }: Props) {
     title: `${product.name} | Webcraft05 Products`,
     description: product.description,
     path: `/products/${product.slug}`,
+    image: getProductImage(product.slug).src,
   });
 }
 
@@ -56,19 +58,34 @@ export default async function ProductDetailPage({ params }: Props) {
         ]}
       />
 
-      <div className="space-y-4">
-        <div className="flex flex-wrap items-center gap-3">
-          <span className="text-xs font-semibold uppercase tracking-wider text-[#38BDF8]">
-            {product.category}
-          </span>
-          <span className="rounded-full border border-[#243044] bg-[#101827] px-3 py-0.5 text-xs font-medium text-[#FF9D24]">
-            {product.status}
+      <div className="grid items-center gap-8 lg:grid-cols-12">
+        <div className="space-y-4 lg:col-span-6">
+          <div className="flex flex-wrap items-center gap-3">
+            <span className="text-xs font-semibold uppercase tracking-wider text-[#38BDF8]">
+              {product.category}
+            </span>
+            <span className="rounded-full border border-[#243044] bg-[#101827] px-3 py-0.5 text-xs font-medium text-[#FF9D24]">
+              {product.status}
+            </span>
+          </div>
+          <h1 className="font-display text-3xl font-bold text-[#F8FAFC] sm:text-5xl">
+            {product.name}
+          </h1>
+          <p className="text-lg leading-relaxed text-[#A1ADBE]">{product.overview}</p>
+        </div>
+        <div className="relative aspect-video w-full overflow-hidden rounded-2xl border border-[#243044] bg-[#060B16] lg:col-span-6">
+          <Image
+            src={getProductImage(product.slug).src}
+            alt={getProductImage(product.slug).alt}
+            fill
+            sizes="(max-width: 1024px) 100vw, 560px"
+            className="object-cover"
+            priority
+          />
+          <span className="absolute left-3 top-3 rounded-md bg-[#060B16]/85 px-2 py-0.5 text-[10px] font-medium text-[#A1ADBE]">
+            Concept Preview
           </span>
         </div>
-        <h1 className="font-display text-3xl font-bold text-[#F8FAFC] sm:text-5xl">
-          {product.name}
-        </h1>
-        <p className="text-lg leading-relaxed text-[#A1ADBE]">{product.overview}</p>
       </div>
 
       <div className="mt-10 grid gap-8 md:grid-cols-2">
@@ -105,13 +122,13 @@ export default async function ProductDetailPage({ params }: Props) {
 
           <div className="flex flex-col gap-3 border-t border-[#243044] pt-4 sm:flex-row">
             <Link
-              href="/consultation"
+              href={`/consultation?product=${encodeURIComponent(product.name)}`}
               className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#FF9D24] px-5 py-3 text-sm font-semibold text-[#111827] hover:bg-[#ffb04d]"
             >
               Request Demo <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
-              href="/get-a-quote"
+              href={`/get-a-quote?projectType=${encodeURIComponent(product.name)}`}
               className="inline-flex flex-1 items-center justify-center rounded-xl border border-[#243044] bg-[#060B16] px-5 py-3 text-sm font-semibold text-[#F8FAFC] hover:border-[#38BDF8]"
             >
               Contact Sales
