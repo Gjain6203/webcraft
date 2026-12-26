@@ -33,9 +33,9 @@ import { FaqAccordion } from "@/components/ui/FaqAccordion";
 import { VideoShowcase } from "@/components/ui/VideoShowcase";
 
 export const metadata = buildMetadata({
-  title: "Webcraft05 | Digital Experiences. Built for Business Growth.",
+  title: "Website & Software Development Company in Jaipur | Webcraft05",
   description:
-    "We design and develop premium websites, interactive 3D experiences, CRM/SaaS platforms, and mobile apps that help ambitious businesses grow.",
+    "Webcraft05 designs and develops custom websites, interactive 3D experiences, mobile apps, CRM/ERP software, and SEO-ready platforms for businesses in Jaipur and across India.",
   path: "/",
 });
 
@@ -145,35 +145,35 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 3. Services Section — All 7 Visual Service Cards */}
+      {/* 3. Our Development Services — 6-card balanced grid + 7th featured horizontal */}
       <section className="mx-auto max-w-[1360px] px-4 py-16 sm:px-6 md:py-24 lg:px-8">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-widest text-[#FF9D24]">
-              Our Services
-            </p>
-            <h2 className="mt-2 font-display text-3xl font-bold text-[#F8FAFC] sm:text-4xl lg:text-5xl">
-              Solutions Built for Modern Businesses
+            <h2 className="font-display text-3xl font-bold text-[#F8FAFC] sm:text-4xl lg:text-[44px]">
+              Our Development Services
             </h2>
+            <p className="mt-2 max-w-2xl text-base text-[#B8C2CE]">
+              From launching a business website to developing custom software, we build digital solutions around your business requirements.
+            </p>
           </div>
           <Link
             href="/services"
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#38BDF8] hover:underline"
           >
-            View all 13 services <ArrowRight className="h-4 w-4" />
+            View all services <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
 
         <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {featuredServices.map((service, idx) => {
+          {featuredServices.slice(0, 6).map((service, idx) => {
             const img = getServiceImage(service.slug);
             return (
               <FadeIn key={service.slug} delay={idx * 0.04}>
                 <Link
                   href={`/services/${service.slug}`}
-                  className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#243044] bg-[#101827]/70 transition-all hover:border-[#38BDF8]/60"
+                  className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#263140] bg-[#101722]/80 transition-colors hover:border-[#38BDF8]/60"
                 >
-                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#060B16]">
+                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#090E18]">
                     <Image
                       src={img.src}
                       alt={img.alt}
@@ -185,13 +185,13 @@ export default function HomePage() {
                   <div className="flex flex-1 flex-col justify-between p-6">
                     <div>
                       <h3 className="font-display text-xl font-semibold text-[#F8FAFC] group-hover:text-[#38BDF8]">
-                        {service.title}
+                        {service.shortTitle}
                       </h3>
-                      <p className="mt-2 text-sm leading-relaxed text-[#A1ADBE]">
+                      <p className="mt-2 text-sm leading-relaxed text-[#B8C2CE]">
                         {service.tagline}
                       </p>
                     </div>
-                    <div className="mt-5 flex items-center justify-end border-t border-[#243044] pt-4 text-xs font-semibold text-[#FF9D24]">
+                    <div className="mt-5 flex items-center justify-end border-t border-[#263140] pt-4 text-xs font-semibold text-[#FF9F24]">
                       Explore Service →
                     </div>
                   </div>
@@ -200,6 +200,35 @@ export default function HomePage() {
             );
           })}
         </div>
+
+        {/* 7th Service: Featured Horizontal Layout */}
+        {featuredServices[6] && (
+          <Link
+            href={`/services/${featuredServices[6].slug}`}
+            className="group mt-6 grid items-center gap-6 overflow-hidden rounded-2xl border border-[#263140] bg-[#101722]/80 transition-colors hover:border-[#FF9F24]/60 md:grid-cols-12"
+          >
+            <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#090E18] md:col-span-5">
+              <Image
+                src={getServiceImage(featuredServices[6].slug).src}
+                alt={getServiceImage(featuredServices[6].slug).alt}
+                fill
+                sizes="(max-width: 768px) 100vw, 520px"
+                className="object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
+            <div className="p-6 md:col-span-7 md:p-8">
+              <h3 className="font-display text-2xl font-semibold text-[#F8FAFC] group-hover:text-[#FF9F24]">
+                {featuredServices[6].shortTitle}
+              </h3>
+              <p className="mt-2.5 max-w-xl text-sm leading-relaxed text-[#B8C2CE] sm:text-base">
+                {featuredServices[6].tagline}
+              </p>
+              <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#FF9F24]">
+                Explore Interactive 3D Websites <ArrowRight className="h-4 w-4" />
+              </span>
+            </div>
+          </Link>
+        )}
       </section>
 
       {/* 4. Interactive 3D Website Showcase */}
@@ -320,10 +349,14 @@ export default function HomePage() {
                   View Details
                 </Link>
                 <Link
-                  href="/consultation"
-                  className="flex-1 rounded-lg bg-[#FF9D24] px-3 py-2 text-center text-xs font-semibold text-[#111827] hover:bg-[#ffb04d]"
+                  href={
+                    product.status === "In Development"
+                      ? `/get-a-quote?projectType=${encodeURIComponent(product.name)}`
+                      : `/consultation?product=${encodeURIComponent(product.name)}`
+                  }
+                  className="flex-1 rounded-lg bg-[#FF9F24] px-3 py-2 text-center text-xs font-semibold text-[#111827] hover:bg-[#FFB347]"
                 >
-                  Request Demo
+                  {product.status === "In Development" ? "Register Interest" : "Request Demo"}
                 </Link>
               </div>
             </div>
@@ -497,45 +530,35 @@ export default function HomePage() {
       {/* 9. Development Process & Tech Stack */}
       <section className="mx-auto max-w-[1360px] px-4 py-16 sm:px-6 md:py-24 lg:px-8">
         <div className="max-w-2xl">
-          <p className="text-xs font-semibold uppercase tracking-widest text-[#FF9D24]">
-            Our Process
-          </p>
-          <h2 className="mt-2 font-display text-3xl font-bold text-[#F8FAFC] sm:text-4xl">
-            From Idea to Production in 7 Clear Steps
+          <h2 className="font-display text-3xl font-bold text-[#F8FAFC] sm:text-4xl">
+            How We Work
           </h2>
         </div>
 
-        <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+        <ol className="mt-10 grid gap-6 border-l border-[#263140] pl-6 md:grid-cols-2 md:border-l-0 md:pl-0 lg:grid-cols-4">
           {processSteps.map((item) => (
-            <div key={item.step} className="rounded-2xl border border-[#243044] bg-[#101827]/60 p-6">
-              <span className="font-display text-2xl font-bold text-[#FF9D24]">{item.step}</span>
-              <h3 className="mt-2 font-display text-base font-semibold text-[#F8FAFC]">{item.title}</h3>
-              <p className="mt-1.5 text-xs leading-relaxed text-[#A1ADBE]">{item.desc}</p>
-            </div>
+            <li key={item.step} className="relative border-b border-[#263140] pb-5">
+              <span className="font-display text-sm font-bold text-[#FF9F24]">{item.step}</span>
+              <h3 className="mt-1 font-display text-base font-semibold text-[#F8FAFC]">{item.title}</h3>
+              <p className="mt-1 text-xs leading-relaxed text-[#B8C2CE]">{item.desc}</p>
+            </li>
           ))}
-        </div>
+        </ol>
 
-        <div className="mt-16 grid gap-6 md:grid-cols-3">
+        <div className="mt-16 grid gap-8 border-t border-[#263140] pt-12 md:grid-cols-3">
           {techStackCategories.map((group) => (
-            <div key={group.category} className="rounded-2xl border border-[#243044] bg-[#101827]/40 p-6">
+            <div key={group.category}>
               <h3 className="flex items-center gap-2 font-display text-base font-semibold text-[#F8FAFC]">
                 {group.category.includes("Mobile") ? (
                   <Smartphone className="h-4 w-4 text-[#38BDF8]" />
                 ) : (
-                  <Code2 className="h-4 w-4 text-[#FF9D24]" />
+                  <Code2 className="h-4 w-4 text-[#FF9F24]" />
                 )}
                 {group.category}
               </h3>
-              <div className="mt-4 flex flex-wrap gap-2">
-                {group.items.map((item) => (
-                  <span
-                    key={item}
-                    className="rounded-lg border border-[#243044] bg-[#060B16] px-3 py-1.5 text-xs font-medium text-[#A1ADBE]"
-                  >
-                    {item}
-                  </span>
-                ))}
-              </div>
+              <p className="mt-2.5 text-sm leading-relaxed text-[#B8C2CE]">
+                {group.items.join(" • ")}
+              </p>
             </div>
           ))}
         </div>

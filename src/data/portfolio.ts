@@ -3,7 +3,7 @@ import { LiveDemo, Project } from "@/types";
 export const projects: Project[] = [
   {
     slug: "luxury-real-estate-portal",
-    title: "Real Estate — Property Discovery & Lead Portal",
+    title: "Real Estate Property Portal",
     client: "Real Estate Partner",
     category: "Real Estate",
     industry: "Real Estate & Architecture",
@@ -25,7 +25,7 @@ export const projects: Project[] = [
   },
   {
     slug: "enterprise-crm-admin-portal",
-    title: "Business CRM & Role-Based Admin Dashboard",
+    title: "Business CRM Dashboard",
     client: "Enterprise SaaS Client",
     category: "SaaS & CRM",
     industry: "SaaS & Technology",
@@ -47,10 +47,10 @@ export const projects: Project[] = [
   },
   {
     slug: "fine-dining-restaurant-website",
-    title: "Restaurant & Hospitality — Menu & Table Booking",
+    title: "Restaurant Website & Booking",
     client: "Hospitality & Dining",
     category: "Hospitality & Food",
-    industry: "E-Commerce & D2C Brands",
+    industry: "Hospitality & Food",
     summary:
       "Appetizing, mobile-first restaurant website featuring interactive digital menus, chef specials, gallery showcases, and instant table reservation requests.",
     challenge:
@@ -69,7 +69,7 @@ export const projects: Project[] = [
   },
   {
     slug: "ethnic-saree-ecommerce-storefront",
-    title: "Saree & Ethnic Wear — D2C E-Commerce Storefront",
+    title: "Ethnic Wear E-commerce Store",
     client: "Ethnic Fashion Brand",
     category: "E-Commerce & D2C",
     industry: "E-Commerce & D2C Brands",

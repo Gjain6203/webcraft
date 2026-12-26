@@ -4,44 +4,43 @@ export const faqs: FAQ[] = [
   {
     id: "faq-1",
     category: "General",
-    question: "What services does Webcraft05 specialize in?",
+    question: "What services does Webcraft05 provide?",
     answer:
-      "We specialize in high-performance Next.js & TypeScript web development, interactive 3D/WebGL experiences (Three.js & React Three Fiber), conversion-focused UI/UX & motion design (GSAP & Motion), headless e-commerce, and scalable Node.js/MySQL backends.",
+      "We design and develop custom business websites, interactive 3D websites, mobile applications (Android & iOS), CRM & ERP software, e-commerce storefronts, and technical SEO & performance optimization.",
   },
   {
     id: "faq-2",
     category: "Pricing & Timeline",
-    question: "How long does it take to build a custom website?",
+    question: "How much does a business website or custom software cost?",
     answer:
-      "A typical marketing site or landing page takes 2–4 weeks. Full-featured Next.js web applications with custom 3D visuals or e-commerce integrations typically take 4–8 weeks.",
+      "Project cost depends on scope, number of pages or modules, custom integrations, and design requirements. You can use our Project Estimator for an illustrative range or request a tailored quotation.",
   },
   {
     id: "faq-3",
-    category: "Technology",
-    question: "Why do you recommend Next.js and Netlify for Phase 1?",
+    category: "Pricing & Timeline",
+    question: "How long does website or software development take?",
     answer:
-      "Next.js App Router delivers server-rendered SEO, instant page transitions, and strict TypeScript safety. Deploying on Netlify gives you global CDN edge caching, automatic GitHub preview deployments, and built-in Netlify Forms without managing servers.",
+      "Timelines vary based on project complexity, content readiness, and feedback cycles. We share a clear milestone schedule during discovery before starting development.",
   },
   {
     id: "faq-4",
-    category: "Technology",
-    question: "Can we add a custom backend, CMS, or MySQL database later?",
+    category: "General",
+    question: "Can you redesign an existing website or improve its SEO?",
     answer:
-      "Yes. Our frontend architecture separates UI from data services via a typed API layer. In Phase 2, we can connect a dedicated Node.js, Express.js, and MySQL backend hosted on Hostinger VPS or any cloud provider via secure HTTPS REST APIs.",
+      "Yes. We redesign outdated websites for better mobile usability, faster loading, clearer messaging, and stronger technical SEO structure while preserving your existing URLs.",
   },
   {
     id: "faq-5",
     category: "Technology",
-    question: "Will 3D animations slow down my website on mobile?",
+    question: "Do you develop custom CRM, ERP, and mobile applications?",
     answer:
-      "No. We lazy-load all 3D canvases, clamp pixel ratios for mobile GPUs, respect prefers-reduced-motion settings, and provide lightweight static fallbacks if WebGL is unavailable.",
+      "Yes. We build custom CRM/ERP workflows, school and transport management systems, and cross-platform Android & iOS applications tailored to your business operations.",
   },
   {
     id: "faq-6",
     category: "Support",
-    question: "Do you provide post-launch support and maintenance?",
+    question: "Can I use my existing domain and hosting, and do you provide support?",
     answer:
-      "Yes, we offer ongoing maintenance retainers covering performance monitoring, dependency updates, SEO audits, and feature iterations.",
+      "Yes, you retain full ownership of your domain and hosting. We also provide ongoing website maintenance, updates, and technical support after launch.",
   },
 ];
-
