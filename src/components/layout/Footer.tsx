@@ -13,7 +13,7 @@ export function Footer() {
             <Link href="/" className="inline-flex items-center">
               <Image
                 src="/logo.jpg"
-                alt="Webcraft.in"
+                alt="Webcraft05"
                 width={80}
                 height={80}
                 className="h-20 w-20 object-contain mix-blend-lighten"

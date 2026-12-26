@@ -21,7 +21,7 @@ export const services: Service[] = [
     startingPrice: "₹75,000 / $1,200",
     featured: true,
     seo: {
-      title: "Next.js & React Web Development Services | Webcraft.in",
+      title: "Next.js & React Web Development Services | Webcraft05",
       description:
         "Custom Next.js App Router and TypeScript web development for high-speed, SEO-optimized digital products.",
       keywords: ["Next.js development", "React agency India", "TypeScript web apps"],
@@ -47,7 +47,7 @@ export const services: Service[] = [
     startingPrice: "₹90,000 / $1,500",
     featured: true,
     seo: {
-      title: "Interactive 3D & WebGL Development | Webcraft.in",
+      title: "Interactive 3D & WebGL Development | Webcraft05",
       description:
         "High-performance Three.js and React Three Fiber 3D web experiences with mobile optimization and WebGL fallbacks.",
       keywords: ["Three.js agency", "React Three Fiber", "WebGL development"],
@@ -73,7 +73,7 @@ export const services: Service[] = [
     startingPrice: "₹55,000 / $900",
     featured: true,
     seo: {
-      title: "UI/UX & Motion Design Studio | Webcraft.in",
+      title: "UI/UX & Motion Design Studio | Webcraft05",
       description:
         "Conversion-focused UI/UX design systems and GSAP/Motion animations for modern web applications.",
       keywords: ["UI UX design", "GSAP animations", "Motion design agency"],
@@ -99,7 +99,7 @@ export const services: Service[] = [
     startingPrice: "₹1,20,000 / $2,000",
     featured: false,
     seo: {
-      title: "Headless E-Commerce Development | Webcraft.in",
+      title: "Headless E-Commerce Development | Webcraft05",
       description:
         "Fast, conversion-optimized headless e-commerce storefronts built with Next.js and TypeScript.",
       keywords: ["Headless ecommerce", "Next.js storefront", "D2C web development"],
@@ -125,7 +125,7 @@ export const services: Service[] = [
     startingPrice: "₹1,10,000 / $1,800",
     featured: false,
     seo: {
-      title: "Full-Stack Node.js & REST API Development | Webcraft.in",
+      title: "Full-Stack Node.js & REST API Development | Webcraft05",
       description:
         "Secure Node.js, Express.js, TypeScript, and MySQL backend development for scalable web applications.",
       keywords: ["Node.js backend", "REST API development", "MySQL architecture"],
@@ -151,7 +151,7 @@ export const services: Service[] = [
     startingPrice: "₹35,000 / $600",
     featured: false,
     seo: {
-      title: "Web Performance & Technical SEO Audits | Webcraft.in",
+      title: "Web Performance & Technical SEO Audits | Webcraft05",
       description:
         "Comprehensive Core Web Vitals optimization and technical SEO audits for Next.js and React websites.",
       keywords: ["Core Web Vitals optimization", "Technical SEO audit", "Next.js performance"],
@@ -177,7 +177,7 @@ export const services: Service[] = [
     startingPrice: "₹65,000 / $950",
     featured: false,
     seo: {
-      title: "Hospital Website Development | Webcraft.in",
+      title: "Hospital Website Development | Webcraft05",
       description:
         "Custom hospital website design and development with department directories, doctor profiles, and appointment booking.",
       keywords: ["hospital website development", "healthcare web design", "hospital portal"],
@@ -203,7 +203,7 @@ export const services: Service[] = [
     startingPrice: "₹35,000 / $550",
     featured: false,
     seo: {
-      title: "Doctor & Clinic Website Development | Webcraft.in",
+      title: "Doctor & Clinic Website Development | Webcraft05",
       description:
         "Professional doctor and clinic websites with appointment booking, treatment pages, and local SEO.",
       keywords: ["doctor website", "clinic website design", "medical portfolio website"],
@@ -229,7 +229,7 @@ export const services: Service[] = [
     startingPrice: "₹1,25,000 / $1,900",
     featured: false,
     seo: {
-      title: "School CRM & Management Software | Webcraft.in",
+      title: "School CRM & Management Software | Webcraft05",
       description:
         "Custom School CRM for admissions, student management, fee tracking, and parent communication.",
       keywords: ["school CRM", "school management software", "education CRM"],
@@ -255,7 +255,7 @@ export const services: Service[] = [
     startingPrice: "₹1,10,000 / $1,700",
     featured: false,
     seo: {
-      title: "Custom Task Management Software | Webcraft.in",
+      title: "Custom Task Management Software | Webcraft05",
       description:
         "Build custom task management, Kanban, and team productivity web applications with Next.js and TypeScript.",
       keywords: ["task management software", "project management app", "Kanban web app"],
@@ -281,7 +281,7 @@ export const services: Service[] = [
     startingPrice: "₹1,50,000 / $2,400",
     featured: false,
     seo: {
-      title: "Transport & Logistics SaaS Development | Webcraft.in",
+      title: "Transport & Logistics SaaS Development | Webcraft05",
       description:
         "Custom Transport SaaS for fleet management, trip dispatch, consignment tracking, and billing.",
       keywords: ["transport SaaS", "fleet management software", "logistics SaaS"],
@@ -307,7 +307,7 @@ export const services: Service[] = [
     startingPrice: "₹55,000 / $900",
     featured: false,
     seo: {
-      title: "Custom Website Design & Development | Webcraft.in",
+      title: "Custom Website Design & Development | Webcraft05",
       description:
         "Bespoke custom website development using Next.js, TypeScript, and Tailwind CSS.",
       keywords: ["custom website development", "bespoke web design", "Next.js website"],
@@ -333,9 +333,9 @@ export const services: Service[] = [
     startingPrice: "₹1,40,000 / $2,200",
     featured: false,
     seo: {
-      title: "Mobile & Web App Development | Webcraft.in",
+      title: "Mobile & Web App Development | Webcraft05",
       description:
-        "Cross-platform Android, iOS, and web app development services by Webcraft.in.",
+        "Cross-platform Android, iOS, and web app development services by Webcraft05.",
       keywords: ["app development", "mobile app development", "Android iOS app"],
     },
   },

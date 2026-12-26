@@ -8,7 +8,7 @@ import { SeoContentBlock } from "@/components/seo/SeoContentBlock";
 export const metadata = buildMetadata({
   title: "Web Development, 3D & Full-Stack Services",
   description:
-    "Explore Webcraft.in services: Next.js App Router development, interactive Three.js & WebGL, UI/UX motion design, headless e-commerce, and Node.js APIs.",
+    "Explore Webcraft05 services: Next.js App Router development, interactive Three.js & WebGL, UI/UX motion design, headless e-commerce, and Node.js APIs.",
   path: "/services",
 });
 

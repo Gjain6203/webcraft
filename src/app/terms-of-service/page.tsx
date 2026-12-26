@@ -3,7 +3,7 @@ import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 
 export const metadata = buildMetadata({
   title: "Terms of Service",
-  description: "Terms of Service for Webcraft.in.",
+  description: "Terms of Service for Webcraft05.",
   path: "/terms-of-service",
 });
 
@@ -16,7 +16,7 @@ export default function TermsOfServicePage() {
       </h1>
       <div className="mt-6 space-y-4 text-sm leading-relaxed text-slate-300">
         <p>
-          By accessing Webcraft.in, you agree to use this website for lawful purposes. All project engagements are governed by a separate Master Services Agreement (MSA) and Statement of Work (SOW).
+          By accessing Webcraft05, you agree to use this website for lawful purposes. All project engagements are governed by a separate Master Services Agreement (MSA) and Statement of Work (SOW).
         </p>
         <p>
           All content, code samples, and visual assets on this site are the intellectual property of Webcraft Digital Solutions unless otherwise stated.

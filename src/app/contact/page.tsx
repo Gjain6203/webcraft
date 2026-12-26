@@ -8,7 +8,7 @@ import { NetlifyForm } from "@/components/forms/NetlifyForm";
 export const metadata = buildMetadata({
   title: "Contact Us",
   description:
-    "Get in touch with Webcraft.in for web development enquiries, project partnerships, or technical support.",
+    "Get in touch with Webcraft05 for web development enquiries, project partnerships, or technical support.",
   path: "/contact",
 });
 
@@ -62,7 +62,7 @@ export default function ContactPage() {
         </div>
       </div>
 
-      <SeoContentBlock topic="Contact Webcraft.in for Web, CRM, SaaS & App Projects" />
+      <SeoContentBlock topic="Contact Webcraft05 for Web, CRM, SaaS & App Projects" />
     </div>
   );
 }

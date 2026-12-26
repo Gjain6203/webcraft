@@ -4,7 +4,7 @@ export const faqs: FAQ[] = [
   {
     id: "faq-1",
     category: "General",
-    question: "What services does Webcraft.in specialize in?",
+    question: "What services does Webcraft05 specialize in?",
     answer:
       "We specialize in high-performance Next.js & TypeScript web development, interactive 3D/WebGL experiences (Three.js & React Three Fiber), conversion-focused UI/UX & motion design (GSAP & Motion), headless e-commerce, and scalable Node.js/MySQL backends.",
   },

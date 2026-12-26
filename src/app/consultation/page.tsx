@@ -6,7 +6,7 @@ import { NetlifyForm } from "@/components/forms/NetlifyForm";
 export const metadata = buildMetadata({
   title: "Book a Free Consultation",
   description:
-    "Schedule a free 30-minute technical & design consultation with Webcraft.in.",
+    "Schedule a free 30-minute technical & design consultation with Webcraft05.",
   path: "/consultation",
 });
 

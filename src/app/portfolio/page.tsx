@@ -8,7 +8,7 @@ import { SeoContentBlock } from "@/components/seo/SeoContentBlock";
 export const metadata = buildMetadata({
   title: "Portfolio & Case Studies",
   description:
-    "Explore Webcraft.in case studies across FinTech, E-Commerce 3D, Healthcare, and Real Estate.",
+    "Explore Webcraft05 case studies across FinTech, E-Commerce 3D, Healthcare, and Real Estate.",
   path: "/portfolio",
 });
 

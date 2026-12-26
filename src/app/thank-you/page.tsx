@@ -4,7 +4,7 @@ import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
   title: "Thank You",
-  description: "Your submission has been received by Webcraft.in.",
+  description: "Your submission has been received by Webcraft05.",
   path: "/thank-you",
   noIndex: true,
 });
@@ -19,7 +19,7 @@ export default function ThankYouPage() {
         Thank You! We&apos;ve Received Your Request
       </h1>
       <p className="mt-4 text-base text-slate-300">
-        Our team at Webcraft.in will review your details and get back to you within 24 business hours.
+        Our team at Webcraft05 will review your details and get back to you within 24 business hours.
       </p>
       <div className="mt-8 flex flex-wrap justify-center gap-4">
         <Link

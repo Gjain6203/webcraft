@@ -17,7 +17,7 @@ export const blogPosts: BlogPost[] = [
     category: "Engineering",
     author: {
       name: "Aarav Mehta",
-      role: "Principal Architect, Webcraft.in",
+      role: "Principal Architect, Webcraft05",
     },
     publishedAt: "2026-11-18",
     readTime: "5 min read",
@@ -31,7 +31,7 @@ export const blogPosts: BlogPost[] = [
       "Practical techniques for keeping 3D web experiences smooth at 60fps: DPR clamping, lazy loading, and graceful WebGL fallbacks.",
     content: [
       "3D graphics can elevate a brand's digital presence, but poorly optimized WebGL scenes can drain mobile batteries and tank Lighthouse scores. Modern users expect smooth, interactive 3D visuals that load fast on both flagship desktops and mid-range smartphones.",
-      "1. Lazy-Loading 3D Canvases Without Blocking SSR: At Webcraft.in, we always lazy-load Three.js and React Three Fiber canvases using dynamic imports with ssr: false. This ensures the initial HTML and typography paint immediately while the 3D scene hydrates smoothly in the background.",
+      "1. Lazy-Loading 3D Canvases Without Blocking SSR: At Webcraft05, we always lazy-load Three.js and React Three Fiber canvases using dynamic imports with ssr: false. This ensures the initial HTML and typography paint immediately while the 3D scene hydrates smoothly in the background.",
       "2. Device Pixel Ratio (DPR) Clamping: High-DPI mobile screens can force WebGL to render 4x to 9x more pixels than necessary. Clamping DPR to [1, 1.5] keeps visuals sharp while cutting GPU load dramatically.",
       "3. Respecting Reduced-Motion & Providing WebGL Fallbacks: Not every device supports WebGL, and many users enable prefers-reduced-motion. Always provide a lightweight static CSS/SVG fallback so every visitor gets a fast, accessible experience.",
       "4. Combining 3D With GSAP & Motion: Pairing subtle 3D geometry with hardware-accelerated GSAP ScrollTrigger and Motion transitions creates a premium, studio-grade feel without sacrificing Core Web Vitals.",
@@ -39,7 +39,7 @@ export const blogPosts: BlogPost[] = [
     category: "3D & Motion",
     author: {
       name: "Riya Sharma",
-      role: "Creative Technologist, Webcraft.in",
+      role: "Creative Technologist, Webcraft05",
     },
     publishedAt: "2026-10-29",
     readTime: "4 min read",
@@ -60,7 +60,7 @@ export const blogPosts: BlogPost[] = [
     category: "Architecture",
     author: {
       name: "Vikram Nair",
-      role: "Full-Stack Lead, Webcraft.in",
+      role: "Full-Stack Lead, Webcraft05",
     },
     publishedAt: "2026-10-05",
     readTime: "6 min read",
@@ -82,7 +82,7 @@ export const blogPosts: BlogPost[] = [
     category: "Digital Strategy",
     author: {
       name: "Aarav Mehta",
-      role: "Principal Architect, Webcraft.in",
+      role: "Principal Architect, Webcraft05",
     },
     publishedAt: "2026-12-15",
     readTime: "6 min read",
@@ -103,7 +103,7 @@ export const blogPosts: BlogPost[] = [
     category: "Healthcare",
     author: {
       name: "Riya Sharma",
-      role: "Creative Technologist, Webcraft.in",
+      role: "Creative Technologist, Webcraft05",
     },
     publishedAt: "2026-12-10",
     readTime: "5 min read",
@@ -124,7 +124,7 @@ export const blogPosts: BlogPost[] = [
     category: "EdTech & CRM",
     author: {
       name: "Vikram Nair",
-      role: "Full-Stack Lead, Webcraft.in",
+      role: "Full-Stack Lead, Webcraft05",
     },
     publishedAt: "2026-12-04",
     readTime: "6 min read",
@@ -145,7 +145,7 @@ export const blogPosts: BlogPost[] = [
     category: "SaaS & Logistics",
     author: {
       name: "Vikram Nair",
-      role: "Full-Stack Lead, Webcraft.in",
+      role: "Full-Stack Lead, Webcraft05",
     },
     publishedAt: "2026-11-26",
     readTime: "5 min read",
@@ -166,7 +166,7 @@ export const blogPosts: BlogPost[] = [
     category: "Mobile Apps",
     author: {
       name: "Aarav Mehta",
-      role: "Principal Architect, Webcraft.in",
+      role: "Principal Architect, Webcraft05",
     },
     publishedAt: "2026-11-12",
     readTime: "5 min read",

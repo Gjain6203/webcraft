@@ -5,9 +5,9 @@ import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { SeoContentBlock } from "@/components/seo/SeoContentBlock";
 
 export const metadata = buildMetadata({
-  title: "About Webcraft.in",
+  title: "About Webcraft05",
   description:
-    "Learn about Webcraft.in—our engineering philosophy, core values, and two-phase scalable web architecture.",
+    "Learn about Webcraft05—our engineering philosophy, core values, and two-phase scalable web architecture.",
   path: "/about",
 });
 
@@ -71,7 +71,7 @@ export default function AboutPage() {
         </Link>
       </div>
 
-      <SeoContentBlock topic="About Webcraft.in — Full-Stack, 3D & Mobile App Studio" />
+      <SeoContentBlock topic="About Webcraft05 — Full-Stack, 3D & Mobile App Studio" />
     </div>
   );
 }
