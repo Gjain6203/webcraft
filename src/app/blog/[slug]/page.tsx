@@ -5,6 +5,8 @@ import { buildMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { NetlifyForm } from "@/components/forms/NetlifyForm";
+import { getRemainingPageContent } from "@/data/webcraft-remaining-content";
+import { PageContentRenderer } from "@/components/content/PageContentRenderer";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -86,11 +88,25 @@ export default async function BlogPostPage({ params }: Props) {
         />
       </div>
 
-      <div className="mt-8 space-y-5 text-base leading-relaxed text-slate-300">
-        {post.content.map((paragraph, idx) => (
-          <p key={idx}>{paragraph}</p>
-        ))}
-      </div>
+      {(() => {
+        const content = getRemainingPageContent(`/blog/${post.slug}`);
+        if (content) {
+          return (
+            <PageContentRenderer
+              sections={content.sections}
+              faqs={content.faqs}
+              relatedRoutes={content.relatedRoutes}
+            />
+          );
+        }
+        return (
+          <div className="mt-8 space-y-5 text-base leading-relaxed text-slate-300">
+            {post.content.map((paragraph, idx) => (
+              <p key={idx}>{paragraph}</p>
+            ))}
+          </div>
+        );
+      })()}
 
       <section className="mt-14 border-t border-slate-800 pt-10">
         <div className="mb-6">

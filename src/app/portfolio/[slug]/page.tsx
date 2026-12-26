@@ -5,6 +5,8 @@ import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { getPortfolioImage, getProjectBySlug, projects } from "@/data";
 import { buildMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
+import { getRemainingPageContent } from "@/data/webcraft-remaining-content";
+import { PageContentRenderer } from "@/components/content/PageContentRenderer";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -115,35 +117,19 @@ export default async function ProjectDetailPage({ params }: Props) {
         </Link>
       </div>
 
-      {/* Contextual Service Links */}
-      <section className="mt-14 rounded-2xl border border-[#263140] bg-[#101722]/60 p-6 sm:p-8">
-        <h2 className="font-display text-xl font-bold text-[#F8FAFC]">
-          Related Services
-        </h2>
-        <p className="mt-2 text-sm text-[#B8C2CE]">
-          Explore how Webcraft05 builds similar {project.category.toLowerCase()} solutions for businesses in Jaipur and across India.
-        </p>
-        <div className="mt-4 flex flex-wrap gap-3">
-          <Link
-            href="/services/custom-website-development"
-            className="rounded-lg border border-[#263140] bg-[#090E18] px-4 py-2 text-xs font-semibold text-[#F8FAFC] hover:border-[#FF9F24]"
-          >
-            Custom Website Development
-          </Link>
-          <Link
-            href="/services/full-stack-apis"
-            className="rounded-lg border border-[#263140] bg-[#090E18] px-4 py-2 text-xs font-semibold text-[#F8FAFC] hover:border-[#FF9F24]"
-          >
-            Custom Software &amp; APIs
-          </Link>
-          <Link
-            href="/project-estimator"
-            className="rounded-lg border border-[#263140] bg-[#090E18] px-4 py-2 text-xs font-semibold text-[#38BDF8] hover:border-[#38BDF8]"
-          >
-            Estimate Project Cost
-          </Link>
-        </div>
-      </section>
+      {(() => {
+        const content = getRemainingPageContent(`/portfolio/${project.slug}`);
+        if (content) {
+          return (
+            <PageContentRenderer
+              sections={content.sections}
+              faqs={content.faqs}
+              relatedRoutes={content.relatedRoutes}
+            />
+          );
+        }
+        return null;
+      })()}
     </div>
   );
 }
