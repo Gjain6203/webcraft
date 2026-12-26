@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, Layers, Sparkles } from "lucide-react";
+import { ArrowRight, Layers, Sparkles } from "lucide-react";
 import {
   companyInfo,
   faqs,
@@ -13,6 +13,7 @@ import { Hero3DWrapper } from "@/components/three/Hero3DWrapper";
 import { FadeIn } from "@/components/motion/MotionPrimitives";
 import { GsapReveal } from "@/components/motion/GsapReveal";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { FaqAccordion } from "@/components/ui/FaqAccordion";
 
 export const metadata = buildMetadata({
   title: `${companyInfo.name} | ${companyInfo.tagline}`,
@@ -283,24 +284,16 @@ export default function HomePage() {
       {/* FAQs */}
       <section className="border-t border-slate-800/80 bg-slate-900/20">
         <div className="mx-auto max-w-4xl px-4 py-20 sm:px-6 lg:px-8">
-          <h2 className="text-center font-display text-3xl font-bold text-white">
-            Frequently Asked Questions
-          </h2>
-          <div className="mt-10 space-y-4">
-            {faqs.slice(0, 4).map((faq) => (
-              <div
-                key={faq.id}
-                className="rounded-2xl border border-slate-800 bg-slate-950/80 p-6"
-              >
-                <h3 className="flex items-start gap-2.5 text-base font-semibold text-white">
-                  <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-sky-400" />
-                  {faq.question}
-                </h3>
-                <p className="mt-2.5 pl-7 text-sm leading-relaxed text-slate-400">
-                  {faq.answer}
-                </p>
-              </div>
-            ))}
+          <div className="text-center">
+            <p className="text-xs font-semibold uppercase tracking-widest text-amber-400">
+              Support &amp; Answers
+            </p>
+            <h2 className="mt-2 font-display text-3xl font-bold text-white sm:text-4xl">
+              Frequently Asked Questions
+            </h2>
+          </div>
+          <div className="mt-10">
+            <FaqAccordion items={faqs} />
           </div>
         </div>
       </section>
