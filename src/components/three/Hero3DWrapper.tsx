@@ -9,7 +9,7 @@ const HeroCanvas = dynamic(() => import("./HeroCanvas"), {
   loading: () => (
     <div className="relative h-full w-full overflow-hidden rounded-2xl border border-[#243044] bg-[#060B16]">
       <Image
-        src="/images/hero/hero-digital-experience.jpg"
+        src="/images/hero/hero-digital-experience.webp"
         alt="Webcraft05 Digital Experiences"
         fill
         className="object-cover"
@@ -44,7 +44,7 @@ export function Hero3DWrapper() {
     return (
       <div className="relative h-full w-full overflow-hidden rounded-2xl border border-[#243044] bg-[#060B16]">
         <Image
-          src="/images/hero/hero-digital-experience.jpg"
+          src="/images/hero/hero-digital-experience.webp"
           alt="Webcraft05 Digital Experiences"
           fill
           className="object-cover"
