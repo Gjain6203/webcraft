@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Webcraft.in Netlify Forms Definition</title>
+  </head>
+  <body>
+    <!-- Contact Enquiry Form -->
+    <form
+      name="contact-enquiry"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      hidden
+    >
+      <input type="hidden" name="form-name" value="contact-enquiry" />
+      <input name="bot-field" />
+      <input name="name" type="text" />
+      <input name="email" type="email" />
+      <input name="phone" type="tel" />
+      <input name="company" type="text" />
+      <input name="subject" type="text" />
+      <textarea name="message"></textarea>
+    </form>
+
+    <!-- Project Enquiry Form -->
+    <form
+      name="project-enquiry"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      hidden
+    >
+      <input type="hidden" name="form-name" value="project-enquiry" />
+      <input name="bot-field" />
+      <input name="name" type="text" />
+      <input name="email" type="email" />
+      <input name="phone" type="tel" />
+      <input name="company" type="text" />
+      <input name="service" type="text" />
+      <input name="budget" type="text" />
+      <input name="timeline" type="text" />
+      <textarea name="message"></textarea>
+    </form>
+
+    <!-- Get a Quote Form -->
+    <form
+      name="quote-request"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      hidden
+    >
+      <input type="hidden" name="form-name" value="quote-request" />
+      <input name="bot-field" />
+      <input name="name" type="text" />
+      <input name="email" type="email" />
+      <input name="phone" type="tel" />
+      <input name="company" type="text" />
+      <input name="projectType" type="text" />
+      <input name="budget" type="text" />
+      <textarea name="message"></textarea>
+    </form>
+
+    <!-- Free Consultation Form -->
+    <form
+      name="consultation-request"
+      method="POST"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      hidden
+    >
+      <input type="hidden" name="form-name" value="consultation-request" />
+      <input name="bot-field" />
+      <input name="name" type="text" />
+      <input name="email" type="email" />
+      <input name="phone" type="tel" />
+      <input name="company" type="text" />
+      <input name="preferredDate" type="text" />
+      <input name="preferredTime" type="text" />
+      <input name="topic" type="text" />
+      <textarea name="message"></textarea>
+    </form>
+  </body>
+</html>
+
