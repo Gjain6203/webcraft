@@ -5,6 +5,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
+import { FloatingEnquiry } from "@/components/ui/FloatingEnquiry";
 import { SITE_URL, companyInfo, contactInfo } from "@/data";
 
 const spaceGrotesk = Space_Grotesk({
@@ -87,6 +88,7 @@ export default function RootLayout({
           </main>
           <Footer />
         </div>
+        <FloatingEnquiry />
       </body>
     </html>
   );
