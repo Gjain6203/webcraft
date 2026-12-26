@@ -63,6 +63,8 @@ export function FloatingEnquiry() {
               fields={[
                 { name: "name", label: "Full Name", type: "text", required: true, placeholder: "Your name" },
                 { name: "email", label: "Email Address", type: "email", required: true, placeholder: "you@company.com" },
+                { name: "phone", label: "Phone / WhatsApp", type: "tel", placeholder: "+91 98765 43210" },
+                { name: "company", label: "Company / Brand", type: "text", placeholder: "Acme Corp" },
                 { name: "subject", label: "Subject", type: "text", required: true, placeholder: "Website / App / CRM Enquiry" },
                 { name: "message", label: "Message", type: "textarea", required: true, placeholder: "Tell us about your project..." },
               ]}
@@ -73,3 +75,4 @@ export function FloatingEnquiry() {
     </>
   );
 }
+
