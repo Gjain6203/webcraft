@@ -22,10 +22,10 @@ export default function ProductsPage() {
           Webcraft Products
         </p>
         <h1 className="mt-2 font-display text-4xl font-bold text-[#F8FAFC] sm:text-5xl">
-          Business-Ready Software &amp; SaaS Platforms
+          Business Software Products
         </h1>
-        <p className="mt-4 text-lg text-[#A1ADBE]">
-          Customizable CRM, ERP, and operations software built for transport fleets, schools, real estate teams, and growing SMEs.
+        <p className="mt-4 text-lg text-[#B8C2CE]">
+          Explore software for transport operations, school administration, employee time records, task management, property enquiries and billing. Review each product&apos;s current availability and request a demonstration or register interest to discuss your requirements.
         </p>
       </div>
 

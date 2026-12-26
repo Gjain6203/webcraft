@@ -18,11 +18,11 @@ export default function IndustriesPage() {
       <Breadcrumbs items={[{ label: "Industries", href: "/industries" }]} />
 
       <div className="max-w-3xl">
-        <h1 className="font-display text-4xl font-bold text-white sm:text-5xl">
-          Industries We Serve
+        <h1 className="font-display text-4xl font-bold text-[#F8FAFC] sm:text-5xl">
+          Digital Solutions for Different Industries
         </h1>
-        <p className="mt-4 text-lg text-slate-300">
-          We tailor architecture, UX, and compliance to the unique demands of your sector.
+        <p className="mt-4 text-lg text-[#B8C2CE]">
+          Different businesses need different workflows. Explore how websites, mobile apps and custom software can support healthcare, property, e-commerce, technology and financial services. Each solution is scoped according to the industry&apos;s information, operational and integration requirements.
         </p>
       </div>
 

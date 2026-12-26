@@ -23,8 +23,11 @@ export default function FreeWebsiteAuditPage() {
         <h1 className="mt-2 font-display text-4xl font-bold text-[#F8FAFC]">
           Request a Free Website Audit
         </h1>
-        <p className="mt-3 text-base text-[#A1ADBE]">
-          Share your website URL and primary concern. Our engineering &amp; SEO team will manually review your site and send actionable recommendations.
+        <p className="mt-3 text-base text-[#B8C2CE]">
+          Share your website URL and the issues you want to address. We can review areas such as website structure, mobile usability, page content, metadata and loading behavior to identify possible improvements.
+        </p>
+        <p className="mt-2 text-xs text-[#94A3B8]">
+          An initial audit is an assessment, not a guarantee of rankings or performance scores. Do not share account passwords or private credentials in the form.
         </p>
       </div>
 

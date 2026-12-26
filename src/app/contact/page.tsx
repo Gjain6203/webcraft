@@ -20,10 +20,13 @@ export default function ContactPage() {
       <div className="grid gap-12 lg:grid-cols-12">
         <div className="space-y-6 lg:col-span-5">
           <h1 className="font-display text-4xl font-bold text-[#F8FAFC]">
-            Let&apos;s Discuss Your Project
+            Contact Webcraft05
           </h1>
           <p className="text-base text-[#B8C2CE]">
-            Tell us what you would like to build, improve or automate. We can discuss your requirements and recommend a suitable development approach for your business.
+            Tell us about your website, mobile app or business software requirements. Include the type of project, your main objective and any existing systems that need to be considered. We can use that information to discuss a suitable next step.
+          </p>
+          <p className="text-xs text-[#94A3B8]">
+            Please do not include passwords, payment details or sensitive customer records in this enquiry.
           </p>
 
           <div className="space-y-4 rounded-2xl border border-slate-800 bg-slate-900/40 p-6 text-sm text-slate-300">

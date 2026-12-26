@@ -22,11 +22,14 @@ export default async function GetAQuotePage({
       <Breadcrumbs items={[{ label: "Get a Quote", href: "/get-a-quote" }]} />
 
       <div className="mb-8">
-        <h1 className="font-display text-4xl font-bold text-white">
+        <h1 className="font-display text-4xl font-bold text-[#F8FAFC]">
           Request a Project Quote
         </h1>
-        <p className="mt-3 text-base text-slate-300">
-          Share your project scope, timeline, and budget range. We&apos;ll prepare a clear technical proposal.
+        <p className="mt-3 text-base text-[#B8C2CE]">
+          Share the scope of the project you have in mind. Useful details include the required pages or modules, target users, integrations, timeline and whether an existing website or application needs to be updated.
+        </p>
+        <p className="mt-2 text-xs text-[#94A3B8]">
+          An initial quote depends on the agreed requirements. Additional functionality or changes may affect the final scope.
         </p>
       </div>
 

@@ -23,11 +23,11 @@ export default function BlogPage() {
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }]} />
 
       <div className="max-w-3xl">
-        <h1 className="font-display text-4xl font-bold text-white sm:text-5xl">
-          Engineering & Design Insights
+        <h1 className="font-display text-4xl font-bold text-[#F8FAFC] sm:text-5xl">
+          Website, Software and Business Technology Insights
         </h1>
-        <p className="mt-4 text-lg text-slate-300">
-          Deep dives into modern web architecture, 3D optimization, and SEO.
+        <p className="mt-4 text-lg text-[#B8C2CE]">
+          Read practical articles about website development, technical SEO, mobile applications, business automation and software planning. Our aim is to help business owners and teams evaluate requirements before starting a digital project.
         </p>
       </div>
 

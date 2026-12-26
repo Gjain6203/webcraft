@@ -17,11 +17,11 @@ export default function PortfolioPage() {
       <Breadcrumbs items={[{ label: "Portfolio", href: "/portfolio" }]} />
 
       <div className="max-w-3xl">
-        <h1 className="font-display text-4xl font-bold text-white sm:text-5xl">
-          Selected Work & Case Studies
+        <h1 className="font-display text-4xl font-bold text-[#F8FAFC] sm:text-5xl">
+          Website and Software Project Showcases
         </h1>
-        <p className="mt-4 text-lg text-slate-300">
-          Measurable business outcomes delivered through modern web engineering.
+        <p className="mt-4 text-lg text-[#B8C2CE]">
+          Explore selected website and interface examples across industries. Each showcase demonstrates a design or development approach. Individual pages identify the relevant scope; concept work should be distinguished from verified client implementations.
         </p>
       </div>
 

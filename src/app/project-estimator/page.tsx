@@ -21,10 +21,13 @@ export default function ProjectEstimatorPage() {
           Cost Estimator
         </p>
         <h1 className="mt-2 font-display text-4xl font-bold text-[#F8FAFC]">
-          Interactive Project Cost Estimator
+          Estimate Your Website or Software Project
         </h1>
-        <p className="mt-3 text-base text-[#A1ADBE]">
-          Select your project type, scope, and features to get an illustrative budget range, then request a tailored quotation.
+        <p className="mt-3 text-base text-[#B8C2CE]">
+          Choose the relevant project requirements to explore an initial cost estimate. The total depends on the number of pages or modules, integrations, design needs and ongoing support.
+        </p>
+        <p className="mt-2 text-xs text-[#94A3B8]">
+          An estimator result is indicative, not a binding quote. Final pricing and timelines depend on the agreed scope.
         </p>
       </div>
 

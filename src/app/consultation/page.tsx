@@ -22,11 +22,14 @@ export default async function ConsultationPage({
       <Breadcrumbs items={[{ label: "Free Consultation", href: "/consultation" }]} />
 
       <div className="mb-8">
-        <h1 className="font-display text-4xl font-bold text-white">
-          Book a Free 30-Minute Consultation
+        <h1 className="font-display text-4xl font-bold text-[#F8FAFC]">
+          Book a Project Consultation
         </h1>
-        <p className="mt-3 text-base text-slate-300">
-          Discuss your architecture, Next.js migration, 3D visuals, or growth roadmap with our lead engineers.
+        <p className="mt-3 text-base text-[#B8C2CE]">
+          Use this form to discuss your idea, review an existing website or request a demonstration of a listed software product. Describe what you want to achieve and which areas you would like to explore.
+        </p>
+        <p className="mt-2 text-xs text-[#94A3B8]">
+          A consultation request is not a confirmed booking until we have agreed on the details.
         </p>
       </div>
 
