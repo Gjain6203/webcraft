@@ -1,7 +1,8 @@
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CheckCircle2, ArrowRight } from "lucide-react";
-import { SITE_URL, getServiceBySlug, services } from "@/data";
+import { SITE_URL, getServiceBySlug, getServiceImage, services } from "@/data";
 import { buildMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -55,14 +56,26 @@ export default async function ServiceDetailPage({ params }: Props) {
         ]}
       />
 
-      <div className="space-y-6">
-        <h1 className="font-display text-4xl font-bold text-white sm:text-5xl">
-          {service.title}
-        </h1>
-        <p className="text-xl text-sky-300">{service.tagline}</p>
-        <p className="text-base leading-relaxed text-slate-300">
-          {service.description}
-        </p>
+      <div className="grid items-center gap-8 lg:grid-cols-12">
+        <div className="space-y-5 lg:col-span-7">
+          <h1 className="font-display text-4xl font-bold text-[#F8FAFC] sm:text-5xl">
+            {service.title}
+          </h1>
+          <p className="text-xl text-[#38BDF8]">{service.tagline}</p>
+          <p className="text-base leading-relaxed text-[#A1ADBE]">
+            {service.description}
+          </p>
+        </div>
+        <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[#243044] bg-[#060B16] lg:col-span-5">
+          <Image
+            src={getServiceImage(service.slug).src}
+            alt={getServiceImage(service.slug).alt}
+            fill
+            sizes="(max-width: 1024px) 100vw, 420px"
+            className="object-cover"
+            priority
+          />
+        </div>
       </div>
 
       <div className="mt-10 grid gap-8 md:grid-cols-2">

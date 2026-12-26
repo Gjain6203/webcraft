@@ -1,57 +1,200 @@
-export interface AssetSpec {
-  id: string;
-  category: "hero" | "service" | "industry" | "blog" | "video";
-  filename: string;
-  dimensions: string;
-  status: "Local Fallback" | "Pending Generation";
-  prompt: string;
-}
+export const HERO_ASSETS = {
+  image: "/images/hero/hero-digital-experience.webp",
+  alt: "Webcraft05 digital design studio composition with laptop, mobile and dashboard interfaces",
+  video: "/videos/webcraft-showreel.mp4",
+};
 
-export const assetManifest: AssetSpec[] = [
+export const SHOWCASE_VIDEOS = {
+  interactive3d: {
+    video: "/videos/interactive-3d-website.mp4",
+    poster: "/images/services/interactive-3d.webp",
+    alt: "Interactive 3D architectural WebGL website showcase",
+  },
+  crmSaas: {
+    video: "/videos/crm-saas-showcase.mp4",
+    poster: "/images/services/crm-erp.webp",
+    alt: "Enterprise CRM, ERP and SaaS software showcase",
+  },
+};
+
+export const SERVICE_IMAGES: Record<string, { src: string; alt: string }> = {
+  "nextjs-web-development": {
+    src: "/images/services/website-development.webp",
+    alt: "Next.js and React web development on desktop and mobile devices",
+  },
+  "custom-website-development": {
+    src: "/images/services/website-development.webp",
+    alt: "Custom website design and development",
+  },
+  "interactive-3d-webgl": {
+    src: "/images/services/interactive-3d.webp",
+    alt: "Interactive 3D WebGL website experience",
+  },
+  "ui-ux-motion-design": {
+    src: "/images/services/ui-ux-design.webp",
+    alt: "UI/UX design system and motion prototypes",
+  },
+  "ecommerce-platforms": {
+    src: "/images/services/ecommerce-development.webp",
+    alt: "High-conversion e-commerce storefront on desktop and mobile",
+  },
+  "full-stack-apis": {
+    src: "/images/services/crm-erp.webp",
+    alt: "Full-stack REST API and enterprise software architecture",
+  },
+  "performance-seo-audits": {
+    src: "/images/services/technical-seo.webp",
+    alt: "Technical SEO and Core Web Vitals performance analytics",
+  },
+  "hospital-website-development": {
+    src: "/images/industries/industry-healthcare.webp",
+    alt: "Hospital website development and patient portal",
+  },
+  "doctor-website-development": {
+    src: "/images/industries/industry-healthcare.webp",
+    alt: "Doctor and clinic website design",
+  },
+  "school-crm-software": {
+    src: "/images/industries/industry-education.webp",
+    alt: "School CRM and education management software",
+  },
+  "task-management-software": {
+    src: "/images/services/crm-erp.webp",
+    alt: "Task management and team productivity software",
+  },
+  "transport-saas-platform": {
+    src: "/images/industries/industry-logistics.webp",
+    alt: "Transport and logistics SaaS platform",
+  },
+  "mobile-app-development": {
+    src: "/images/services/mobile-app-development.webp",
+    alt: "Cross-platform mobile app development on smartphones",
+  },
+};
+
+export const INDUSTRY_IMAGES: Record<string, { src: string; alt: string }> = {
+  "saas-technology": {
+    src: "/images/industries/industry-saas-startups.webp",
+    alt: "SaaS and technology startups",
+  },
+  "fintech-banking": {
+    src: "/images/services/crm-erp.webp",
+    alt: "FinTech and financial services platforms",
+  },
+  "ecommerce-d2c": {
+    src: "/images/industries/industry-ecommerce.webp",
+    alt: "E-Commerce and D2C brands",
+  },
+  "healthcare-wellness": {
+    src: "/images/industries/industry-healthcare.webp",
+    alt: "Healthcare and MedTech digital solutions",
+  },
+  "real-estate-architecture": {
+    src: "/images/industries/industry-real-estate.webp",
+    alt: "Real estate and architecture portals",
+  },
+};
+
+export const ADDITIONAL_INDUSTRY_SHOWCASE = [
   {
-    id: "hero-digital-experience",
-    category: "hero",
-    filename: "/images/hero/hero-digital-experience.webp",
-    dimensions: "1920x1440",
-    status: "Pending Generation",
-    prompt:
-      "Premium photorealistic 3D digital design studio composition, futuristic floating laptop, mobile smartphone and interactive business dashboard screens, realistic glass materials, brushed metal, dark midnight navy environment, sophisticated amber-orange lighting with subtle cyan highlights, cinematic studio lighting, no text, no logos, no watermark.",
+    name: "Education",
+    src: "/images/industries/industry-education.webp",
+    alt: "Education and School CRM solutions",
+    href: "/services/school-crm-software",
+    desc: "School CRMs, admissions pipelines, and student portals.",
   },
   {
-    id: "website-development",
-    category: "service",
-    filename: "/images/services/website-development.webp",
-    dimensions: "1200x900",
-    status: "Pending Generation",
-    prompt:
-      "High-end desktop and mobile website interfaces displayed on realistic devices, premium creative design workspace, clean editorial web layouts, midnight navy and warm neutral palette.",
+    name: "Transport & Logistics",
+    src: "/images/industries/industry-logistics.webp",
+    alt: "Transport and logistics SaaS",
+    href: "/services/transport-saas-platform",
+    desc: "Fleet dispatch, LR/Bilty, and GST billing software.",
   },
   {
-    id: "interactive-3d",
-    category: "service",
-    filename: "/images/services/interactive-3d.webp",
-    dimensions: "1200x900",
-    status: "Pending Generation",
-    prompt:
-      "Immersive interactive 3D website experience featuring a futuristic architectural model and floating web interface, dark navy and amber accents, high-end WebGL presentation.",
+    name: "Jewellery",
+    src: "/images/industries/industry-jewellery.webp",
+    alt: "Luxury jewellery e-commerce websites",
+    href: "/services/ecommerce-platforms",
+    desc: "High-trust editorial storefronts for jewellery brands.",
   },
   {
-    id: "crm-erp",
-    category: "service",
-    filename: "/images/services/crm-erp.webp",
-    dimensions: "1200x900",
-    status: "Pending Generation",
-    prompt:
-      "Professional enterprise CRM and ERP software concept with a realistic desktop dashboard showing business analytics, sales pipeline, team management, and reports, no private information.",
+    name: "Hospitality",
+    src: "/images/industries/industry-hospitality.webp",
+    alt: "Hospitality and restaurant websites",
+    href: "/portfolio/fine-dining-restaurant-website",
+    desc: "Digital menus, table reservations, and hotel portals.",
   },
   {
-    id: "webcraft-showreel",
-    category: "video",
-    filename: "/videos/showreel/webcraft-showreel.mp4",
-    dimensions: "1920x1080 (16:9)",
-    status: "Pending Generation",
-    prompt:
-      "Cinematic digital agency showreel beginning with a dark premium studio environment, smooth camera movement toward floating website interfaces, interactive 3D architectural experience, CRM dashboard, e-commerce storefront and mobile app devices, silent.",
+    name: "Manufacturing",
+    src: "/images/industries/industry-manufacturing.webp",
+    alt: "Manufacturing ERP and B2B portals",
+    href: "/services/full-stack-apis",
+    desc: "B2B ordering, inventory, and custom ERP workflows.",
   },
 ];
 
+export const BLOG_IMAGES: Record<string, { src: string; alt: string }> = {
+  "why-nextjs-app-router-wins-for-seo-and-speed": {
+    src: "/images/blog/blog-nextjs-seo.webp",
+    alt: "Next.js App Router SEO and Core Web Vitals",
+  },
+  "optimizing-threejs-for-mobile-web": {
+    src: "/images/blog/blog-threejs-mobile.webp",
+    alt: "Optimizing Three.js and React Three Fiber for mobile",
+  },
+  "scaling-from-netlify-forms-to-custom-rest-apis": {
+    src: "/images/blog/blog-netlify-rest-api.webp",
+    alt: "Scaling from Netlify Forms to custom REST APIs",
+  },
+  "ai-powered-websites-and-automation-for-businesses-2026": {
+    src: "/images/blog/blog-ai-automation.webp",
+    alt: "AI-powered websites and business automation",
+  },
+  "hospital-and-doctor-website-design-patient-bookings": {
+    src: "/images/blog/blog-healthcare-websites.webp",
+    alt: "Hospital and doctor website design",
+  },
+  "why-schools-need-custom-school-crm-software": {
+    src: "/images/blog/blog-school-crm.webp",
+    alt: "Custom School CRM software",
+  },
+  "transport-saas-digitizing-fleet-dispatch-and-billing": {
+    src: "/images/blog/blog-transport-saas.webp",
+    alt: "Transport and logistics SaaS",
+  },
+  "flutter-vs-react-native-mobile-app-development-2026": {
+    src: "/images/blog/blog-flutter-react-native.webp",
+    alt: "Flutter vs React Native mobile app development",
+  },
+  "custom-software-3d-websites-digital-growth-guide-2027": {
+    src: "/images/blog/blog-digital-growth-2027.webp",
+    alt: "Custom software and 3D websites digital growth guide 2027",
+  },
+};
+
+export function getServiceImage(slug: string) {
+  return (
+    SERVICE_IMAGES[slug] ?? {
+      src: "/images/services/website-development.webp",
+      alt: "Webcraft05 digital service",
+    }
+  );
+}
+
+export function getIndustryImage(slug: string) {
+  return (
+    INDUSTRY_IMAGES[slug] ?? {
+      src: "/images/industries/industry-saas-startups.webp",
+      alt: "Webcraft05 industry solution",
+    }
+  );
+}
+
+export function getBlogImage(slug: string) {
+  return (
+    BLOG_IMAGES[slug] ?? {
+      src: "/images/blog/blog-digital-growth-2027.webp",
+      alt: "Webcraft05 engineering article",
+    }
+  );
+}

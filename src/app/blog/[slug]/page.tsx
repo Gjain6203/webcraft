@@ -1,5 +1,6 @@
+import Image from "next/image";
 import { notFound } from "next/navigation";
-import { SITE_URL, blogPosts, getBlogPostBySlug } from "@/data";
+import { SITE_URL, blogPosts, getBlogImage, getBlogPostBySlug } from "@/data";
 import { buildMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -68,10 +69,21 @@ export default async function BlogPostPage({ params }: Props) {
           <span>•</span>
           <span>{post.readTime}</span>
         </div>
-        <h1 className="font-display text-3xl font-bold text-white sm:text-4xl">
+        <h1 className="font-display text-3xl font-bold text-[#F8FAFC] sm:text-4xl">
           {post.title}
         </h1>
       </header>
+
+      <div className="relative mt-8 aspect-video w-full overflow-hidden rounded-2xl border border-[#243044] bg-[#060B16]">
+        <Image
+          src={getBlogImage(post.slug).src}
+          alt={getBlogImage(post.slug).alt}
+          fill
+          sizes="(max-width: 768px) 100vw, 768px"
+          className="object-cover"
+          priority
+        />
+      </div>
 
       <div className="mt-8 space-y-5 text-base leading-relaxed text-slate-300">
         {post.content.map((paragraph, idx) => (
