@@ -25,6 +25,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: SITE_URL,
   },
+  verification: {
+    google: "gTUwCPJmrtjAGU--FneL2x5vzuAb1SArn_YYa1kard8",
+  },
   openGraph: {
     type: "website",
     locale: "en_IN",
