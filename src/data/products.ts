@@ -6,6 +6,7 @@ export interface SoftwareProduct {
   status: "Available" | "Demo Available" | "Prototype" | "In Development";
   description: string;
   overview: string;
+  workflowSummary?: string;
   highlights: string[];
   modules: string[];
   platforms: string[];

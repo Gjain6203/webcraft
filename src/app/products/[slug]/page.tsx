@@ -147,7 +147,7 @@ export default async function ProductDetailPage({ params }: Props) {
           How {product.name} Helps Your Business
         </h2>
         <p className="mt-3 text-sm leading-relaxed text-[#B8C2CE]">
-          {product.name} is designed for {product.category.toLowerCase()} teams looking to replace manual spreadsheets and disconnected follow-ups with a structured, easy-to-use system. Every module is built around practical daily workflows, role-based access, and clear operational visibility.
+          {product.overview}
         </p>
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
           <div className="rounded-xl border border-[#263140] bg-[#090E18] p-4">
