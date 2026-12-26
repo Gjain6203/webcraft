@@ -1,7 +1,7 @@
 import { CompanyInfo, ContactInfo, NavItem } from "@/types";
 
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "https://webcraft.netlify.app";
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "https://webcraft05.netlify.app";
 
 export const companyInfo: CompanyInfo = {
   name: "Webcraft.in",
@@ -9,7 +9,7 @@ export const companyInfo: CompanyInfo = {
   tagline: "Engineering High-Conversion Web Experiences & Scalable Digital Products",
   description:
     "Webcraft.in is a modern web engineering studio specializing in Next.js, TypeScript, interactive 3D experiences, and high-performance full-stack applications for ambitious brands.",
-  domain: "https://webcraft.netlify.app",
+  domain: "https://webcraft05.netlify.app",
   foundedYear: 2021,
   stats: [
     { label: "Projects Delivered", value: "50+" },

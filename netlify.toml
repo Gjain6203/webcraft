@@ -11,7 +11,7 @@
 
 # Production environment defaults
 [context.production.environment]
-  NEXT_PUBLIC_SITE_URL = "https://webcraft.netlify.app"
+  NEXT_PUBLIC_SITE_URL = "https://webcraft05.netlify.app"
 
 # Prevent search engines from indexing deploy previews & branch deploys
 [context.deploy-preview.headers]

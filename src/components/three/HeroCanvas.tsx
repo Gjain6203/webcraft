@@ -7,27 +7,47 @@ import type { Mesh } from "three";
 
 function GeometricCore() {
   const meshRef = useRef<Mesh>(null);
+  const ringRef = useRef<Mesh>(null);
 
   useFrame((state) => {
-    if (!meshRef.current) return;
-    meshRef.current.rotation.x = state.clock.getElapsedTime() * 0.18;
-    meshRef.current.rotation.y = state.clock.getElapsedTime() * 0.25;
+    const t = state.clock.getElapsedTime();
+    if (meshRef.current) {
+      meshRef.current.rotation.x = t * 0.2;
+      meshRef.current.rotation.y = t * 0.28;
+    }
+    if (ringRef.current) {
+      ringRef.current.rotation.z = t * 0.35;
+      ringRef.current.rotation.x = Math.PI / 3 + Math.sin(t * 0.5) * 0.15;
+    }
   });
 
   return (
-    <Float speed={1.8} rotationIntensity={0.6} floatIntensity={0.8}>
-      <mesh ref={meshRef} scale={1.85}>
-        <icosahedronGeometry args={[1, 4]} />
-        <MeshDistortMaterial
-          color="#38bdf8"
-          emissive="#0284c7"
-          emissiveIntensity={0.35}
-          roughness={0.2}
-          metalness={0.8}
-          distort={0.32}
-          speed={1.8}
-        />
-      </mesh>
+    <Float speed={1.8} rotationIntensity={0.5} floatIntensity={0.7}>
+      <group>
+        <mesh ref={meshRef} scale={1.35}>
+          <icosahedronGeometry args={[1, 1]} />
+          <MeshDistortMaterial
+            color="#0ea5e9"
+            emissive="#0284c7"
+            emissiveIntensity={0.45}
+            roughness={0.15}
+            metalness={0.85}
+            wireframe
+            distort={0.2}
+            speed={1.5}
+          />
+        </mesh>
+        <mesh ref={ringRef} scale={1.85}>
+          <torusGeometry args={[1, 0.035, 16, 100]} />
+          <meshStandardMaterial
+            color="#f59e0b"
+            emissive="#f59e0b"
+            emissiveIntensity={0.7}
+            roughness={0.2}
+            metalness={0.9}
+          />
+        </mesh>
+      </group>
     </Float>
   );
 }
