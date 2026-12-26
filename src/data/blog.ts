@@ -97,7 +97,7 @@ export const blogPosts: BlogPost[] = [
     content: [
       "When patients search for a specialist or hospital in Jaipur or anywhere in India, their first impression is almost always your website. If the site is slow, hard to navigate on mobile, or lacks clear OPD timings, patients immediately move to the next clinic.",
       "1. Essential Pages for Every Hospital & Doctor Website: A high-converting healthcare website needs dedicated department and treatment pages, verified doctor profiles with qualifications, OPD schedules, and a friction-free appointment request form.",
-      "2. Mobile-First UX & Accessibility: Most patients book appointments from their smartphones. Using clean typography, high-contrast buttons, and instant WhatsApp or form-based booking lifts completed enquiries by up to 3x.",
+      "2. Mobile-First UX & Accessibility: Most patients book appointments from their smartphones. Using clean typography, high-contrast buttons, and instant WhatsApp or form-based booking makes it easier for patients to submit enquiries.",
       "3. Healthcare Technical SEO & Schema Markup: By implementing Hospital and Physician Schema.org structured data, fast AVIF/WebP imagery, and local city keywords, clinics consistently rank higher on Google Search and Google Maps.",
     ],
     category: "Healthcare",

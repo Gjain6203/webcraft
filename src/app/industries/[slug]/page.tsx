@@ -84,11 +84,37 @@ export default async function IndustryDetailPage({ params }: Props) {
         </div>
         <Link
           href="/consultation"
-          className="inline-flex items-center gap-2 rounded-xl bg-sky-500 px-5 py-3 text-sm font-semibold text-slate-950 hover:bg-sky-400"
+          className="inline-flex items-center gap-2 rounded-xl bg-[#FF9F24] px-5 py-3 text-sm font-semibold text-[#111827] hover:bg-[#FFB347]"
         >
-          Book Industry Consultation <ArrowRight className="h-4 w-4" />
+          Request Industry Consultation <ArrowRight className="h-4 w-4" />
         </Link>
       </div>
+
+      <section className="mt-10 rounded-2xl border border-[#263140] bg-[#101722]/60 p-6">
+        <h2 className="font-display text-lg font-semibold text-[#F8FAFC]">
+          Recommended Services &amp; Products for {industry.name}
+        </h2>
+        <div className="mt-4 flex flex-wrap gap-3">
+          <Link
+            href="/services/custom-website-development"
+            className="rounded-lg border border-[#263140] bg-[#090E18] px-4 py-2 text-xs font-semibold text-[#F8FAFC] hover:border-[#FF9F24]"
+          >
+            Custom Website Development
+          </Link>
+          <Link
+            href="/services/full-stack-apis"
+            className="rounded-lg border border-[#263140] bg-[#090E18] px-4 py-2 text-xs font-semibold text-[#F8FAFC] hover:border-[#FF9F24]"
+          >
+            Custom Software &amp; CRM
+          </Link>
+          <Link
+            href="/products"
+            className="rounded-lg border border-[#263140] bg-[#090E18] px-4 py-2 text-xs font-semibold text-[#38BDF8] hover:border-[#38BDF8]"
+          >
+            Explore Software Products
+          </Link>
+        </div>
+      </section>
     </div>
   );
 }

@@ -12,7 +12,7 @@ export const services: Service[] = [
     deliverables: [
       "Custom Next.js App Router architecture",
       "TypeScript strict-mode codebase",
-      "Core Web Vitals optimization (95+ Lighthouse)",
+      "Core Web Vitals optimization",
       "Technical SEO, sitemaps & structured data",
       "Automated CI/CD & preview deployments",
     ],

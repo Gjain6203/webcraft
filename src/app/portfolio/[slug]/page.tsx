@@ -115,33 +115,33 @@ export default async function ProjectDetailPage({ params }: Props) {
         </Link>
       </div>
 
-      {/* Comprehensive SEO & Architecture Breakdown */}
-      <section className="mt-14 space-y-6 rounded-2xl border border-slate-800 bg-slate-900/30 p-6 sm:p-8">
-        <h2 className="font-display text-2xl font-bold text-white">
-          Engineering, SEO &amp; Business Impact Across India
+      {/* Contextual Service Links */}
+      <section className="mt-14 rounded-2xl border border-[#263140] bg-[#101722]/60 p-6 sm:p-8">
+        <h2 className="font-display text-xl font-bold text-[#F8FAFC]">
+          Related Services
         </h2>
-        <p className="text-sm leading-relaxed text-slate-300 sm:text-base">
-          Designed and engineered by Webcraft.in (Jaipur, Rajasthan, India), this {project.category.toLowerCase()} solution demonstrates how modern Next.js App Router architecture, TypeScript, and mobile-first UI/UX directly drive higher organic Google rankings and customer conversions.
+        <p className="mt-2 text-sm text-[#B8C2CE]">
+          Explore how Webcraft05 builds similar {project.category.toLowerCase()} solutions for businesses in Jaipur and across India.
         </p>
-        <div className="grid gap-4 pt-2 sm:grid-cols-3">
-          <div className="rounded-xl border border-slate-800 bg-slate-950/80 p-4">
-            <h3 className="text-sm font-semibold text-sky-400">Performance &amp; Core Web Vitals</h3>
-            <p className="mt-1.5 text-xs leading-relaxed text-slate-400">
-              Optimized JavaScript bundles, AVIF/WebP media delivery, and server-side rendering ensure sub-second page loads across mobile networks in India.
-            </p>
-          </div>
-          <div className="rounded-xl border border-slate-800 bg-slate-950/80 p-4">
-            <h3 className="text-sm font-semibold text-sky-400">Search Engine Optimization</h3>
-            <p className="mt-1.5 text-xs leading-relaxed text-slate-400">
-              Built with semantic HTML5, canonical URLs, XML sitemaps, and structured JSON-LD data so search engines index every service and case study cleanly.
-            </p>
-          </div>
-          <div className="rounded-xl border border-slate-800 bg-slate-950/80 p-4">
-            <h3 className="text-sm font-semibold text-sky-400">Scalable Full-Stack Ready</h3>
-            <p className="mt-1.5 text-xs leading-relaxed text-slate-400">
-              Modular frontend architecture ready to connect with Node.js, Express.js, PHP, MySQL, and Flutter mobile apps as your business grows.
-            </p>
-          </div>
+        <div className="mt-4 flex flex-wrap gap-3">
+          <Link
+            href="/services/custom-website-development"
+            className="rounded-lg border border-[#263140] bg-[#090E18] px-4 py-2 text-xs font-semibold text-[#F8FAFC] hover:border-[#FF9F24]"
+          >
+            Custom Website Development
+          </Link>
+          <Link
+            href="/services/full-stack-apis"
+            className="rounded-lg border border-[#263140] bg-[#090E18] px-4 py-2 text-xs font-semibold text-[#F8FAFC] hover:border-[#FF9F24]"
+          >
+            Custom Software &amp; APIs
+          </Link>
+          <Link
+            href="/project-estimator"
+            className="rounded-lg border border-[#263140] bg-[#090E18] px-4 py-2 text-xs font-semibold text-[#38BDF8] hover:border-[#38BDF8]"
+          >
+            Estimate Project Cost
+          </Link>
         </div>
       </section>
     </div>
