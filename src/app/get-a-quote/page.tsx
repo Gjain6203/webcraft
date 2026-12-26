@@ -10,7 +10,13 @@ export const metadata = buildMetadata({
   path: "/get-a-quote",
 });
 
-export default function GetAQuotePage() {
+export default async function GetAQuotePage({
+  searchParams,
+}: {
+  searchParams: Promise<{ projectType?: string; budget?: string }>;
+}) {
+  const params = await searchParams;
+
   return (
     <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:px-8">
       <Breadcrumbs items={[{ label: "Get a Quote", href: "/get-a-quote" }]} />
@@ -27,6 +33,10 @@ export default function GetAQuotePage() {
       <NetlifyForm
         formName="quote-request"
         submitLabel="Request Quote"
+        initialValues={{
+          ...(params.projectType ? { projectType: params.projectType } : {}),
+          ...(params.budget ? { budget: params.budget } : {}),
+        }}
         fields={[
           { name: "name", label: "Full Name", type: "text", required: true, placeholder: "Your name" },
           { name: "email", label: "Work Email", type: "email", required: true, placeholder: "you@company.com" },

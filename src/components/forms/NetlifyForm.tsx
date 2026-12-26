@@ -25,11 +25,17 @@ interface NetlifyFormProps {
   formName: NetlifyFormName;
   submitLabel: string;
   fields: FormField[];
+  initialValues?: Record<string, string>;
 }
 
-export function NetlifyForm({ formName, submitLabel, fields }: NetlifyFormProps) {
+export function NetlifyForm({
+  formName,
+  submitLabel,
+  fields,
+  initialValues = {},
+}: NetlifyFormProps) {
   const router = useRouter();
-  const [values, setValues] = useState<Record<string, string>>({});
+  const [values, setValues] = useState<Record<string, string>>(initialValues);
   const [botField, setBotField] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);

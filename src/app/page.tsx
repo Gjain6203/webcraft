@@ -23,6 +23,7 @@ import {
   industries,
   projects,
   services,
+  softwareProducts,
   techStackCategories,
 } from "@/data";
 import { buildMetadata } from "@/lib/seo";
@@ -278,7 +279,63 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6. Featured Work */}
+      {/* 6. Our Software Products */}
+      <section className="mx-auto max-w-[1360px] px-4 py-16 sm:px-6 md:py-24 lg:px-8">
+        <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-widest text-[#FF9D24]">
+              Our Software Products
+            </p>
+            <h2 className="mt-2 font-display text-3xl font-bold text-[#F8FAFC] sm:text-4xl">
+              Business-Ready CRM, ERP &amp; SaaS Platforms
+            </h2>
+          </div>
+          <Link
+            href="/products"
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#38BDF8] hover:underline"
+          >
+            View All Products <ArrowRight className="h-4 w-4" />
+          </Link>
+        </div>
+
+        <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {softwareProducts.map((product) => (
+            <div
+              key={product.id}
+              className="flex flex-col justify-between rounded-2xl border border-[#243044] bg-[#101827]/70 p-6"
+            >
+              <div>
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-xs font-semibold text-[#38BDF8]">{product.category}</span>
+                  <span className="rounded-full border border-[#243044] bg-[#060B16] px-2.5 py-0.5 text-[11px] font-medium text-[#FF9D24]">
+                    {product.status}
+                  </span>
+                </div>
+                <h3 className="mt-3 font-display text-lg font-semibold text-[#F8FAFC]">
+                  {product.name}
+                </h3>
+                <p className="mt-2 text-sm text-[#A1ADBE]">{product.description}</p>
+              </div>
+              <div className="mt-5 flex gap-3 border-t border-[#243044] pt-4">
+                <Link
+                  href={`/products/${product.slug}`}
+                  className="flex-1 rounded-lg border border-[#243044] bg-[#060B16] px-3 py-2 text-center text-xs font-semibold text-[#F8FAFC] hover:border-[#38BDF8]"
+                >
+                  View Details
+                </Link>
+                <Link
+                  href="/consultation"
+                  className="flex-1 rounded-lg bg-[#FF9D24] px-3 py-2 text-center text-xs font-semibold text-[#111827] hover:bg-[#ffb04d]"
+                >
+                  Request Demo
+                </Link>
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* 7. Featured Work */}
       <section className="border-y border-[#243044] bg-[#101827]/40">
         <div className="mx-auto max-w-[1360px] px-4 py-16 sm:px-6 md:py-24 lg:px-8">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
@@ -587,6 +644,12 @@ export default function HomePage() {
               className="rounded-xl bg-[#FF9D24] px-6 py-3.5 text-sm font-semibold text-[#111827] hover:bg-[#ffb04d]"
             >
               Start a Project
+            </Link>
+            <Link
+              href="/project-estimator"
+              className="rounded-xl border border-[#243044] bg-[#060B16] px-6 py-3.5 text-sm font-semibold text-[#F8FAFC] hover:border-[#FF9D24] hover:text-[#FF9D24]"
+            >
+              Estimate Project Cost
             </Link>
             <Link
               href="/free-website-audit"

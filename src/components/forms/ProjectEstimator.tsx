@@ -165,7 +165,11 @@ export function ProjectEstimator() {
           </p>
         </div>
         <Link
-          href="/get-a-quote"
+          href={`/get-a-quote?projectType=${encodeURIComponent(
+            projectTypes.find((t) => t.id === selectedType)?.label ?? ""
+          )}&budget=${encodeURIComponent(
+            `₹${estimatedMin.toLocaleString("en-IN")} – ₹${estimatedMax.toLocaleString("en-IN")}`
+          )}`}
           className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#FF9D24] px-6 py-3.5 text-sm font-semibold text-[#111827] hover:bg-[#ffb04d]"
         >
           Request Detailed Quotation <ArrowRight className="h-4 w-4" />

@@ -117,6 +117,8 @@ export const footerNav = {
   ],
   engage: [
     { label: "Get a Quote", href: "/get-a-quote" },
+    { label: "Project Estimator", href: "/project-estimator" },
+    { label: "Free Website Audit", href: "/free-website-audit" },
     { label: "Free Consultation", href: "/consultation" },
     { label: "Privacy Policy", href: "/privacy-policy" },
     { label: "Terms of Service", href: "/terms-of-service" },

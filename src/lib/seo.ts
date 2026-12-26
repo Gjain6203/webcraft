@@ -24,11 +24,14 @@ export function buildMetadata({
   type = "website",
   publishedTime,
   noIndex = false,
-}: BuildMetadataOptions): Metadata {
+  image = "/images/hero/hero-digital-experience.webp",
+}: BuildMetadataOptions & { image?: string }): Metadata {
   const url = getCanonicalUrl(path);
+  const cleanTitle = title.replace(/\s*\|\s*(Webcraft05|Webcraft\.in)(\s*Products)?$/i, "").trim();
+  const ogImageUrl = image.startsWith("http") ? image : `${SITE_URL}${image}`;
 
   return {
-    title,
+    title: cleanTitle,
     description,
     keywords: [
       "Webcraft05",
@@ -52,18 +55,27 @@ export function buildMetadata({
       ? { index: false, follow: false }
       : { index: true, follow: true },
     openGraph: {
-      title,
+      title: `${cleanTitle} | ${companyInfo.name}`,
       description,
       url,
       siteName: companyInfo.name,
       locale: "en_IN",
       type,
+      images: [
+        {
+          url: ogImageUrl,
+          width: 1200,
+          height: 630,
+          alt: cleanTitle,
+        },
+      ],
       ...(publishedTime ? { publishedTime } : {}),
     },
     twitter: {
       card: "summary_large_image",
-      title,
+      title: `${cleanTitle} | ${companyInfo.name}`,
       description,
+      images: [ogImageUrl],
     },
   };
 }
