@@ -14,9 +14,9 @@ export const projects: Project[] = [
     solution:
       "Built a fast, mobile-first Next.js property portal with interactive project cards, floorplan highlights, and direct enquiry forms.",
     results: [
-      "47% increase in qualified site-visit enquiries",
-      "Sub-second mobile page loads",
-      "Clean, SEO-friendly property category pages",
+      "Interactive property search by location, type, and budget",
+      "Mobile-first responsive property galleries",
+      "Structured site-visit enquiry form",
     ],
     techStack: ["Next.js", "TypeScript", "Tailwind CSS", "GSAP"],
     featured: true,
@@ -36,8 +36,8 @@ export const projects: Project[] = [
     solution:
       "Engineered a clean, responsive dashboard with secure login flows, role-based views, and REST API readiness.",
     results: [
-      "60% faster daily workflow management",
-      "100/100 Lighthouse Accessibility score",
+      "Centralized lead pipeline and task tracking",
+      "Role-based access control for admin and staff",
       "Modular architecture ready for MySQL & Node.js",
     ],
     techStack: ["React.js", "Next.js", "TypeScript", "Node.js", "Express.js"],
@@ -58,9 +58,9 @@ export const projects: Project[] = [
     solution:
       "Designed a fast, visual-first web experience with categorized digital menus, location maps, and instant reservation forms.",
     results: [
-      "52% increase in direct table reservation enquiries",
-      "Zero PDF downloads required on mobile",
-      "98/100 mobile performance score",
+      "Direct table reservation enquiry workflow",
+      "Mobile-friendly categorized digital menu",
+      "Responsive layout across mobile and desktop",
     ],
     techStack: ["HTML5", "CSS3", "Next.js", "Tailwind CSS", "Motion"],
     featured: true,
@@ -80,9 +80,9 @@ export const projects: Project[] = [
     solution:
       "Built a lightweight, AVIF/WebP-optimized storefront with instant category filtering and mobile-first product cards.",
     results: [
-      "34% lift in mobile product enquiries",
-      "28% lower bounce rate on collection pages",
-      "Fast, SEO-optimized category structure",
+      "Category and occasion-based product filtering",
+      "Optimized WebP product imagery",
+      "SEO-friendly collection page structure",
     ],
     techStack: ["Next.js", "TypeScript", "Tailwind CSS", "PHP / Node.js"],
     featured: false,
@@ -102,9 +102,9 @@ export const projects: Project[] = [
     solution:
       "Built a responsive Next.js showcase with smooth GSAP transitions, categorized event services, and Netlify Forms lead capture.",
     results: [
-      "45% increase in event booking enquiries",
-      "Fast-loading gallery experience on mobile",
-      "Structured local SEO for event services",
+      "Curated event service packages and gallery",
+      "Mobile-friendly event booking enquiry form",
+      "Local SEO structure for event services",
     ],
     techStack: ["Next.js", "TypeScript", "Tailwind CSS", "GSAP", "Netlify"],
     featured: false,
@@ -124,9 +124,9 @@ export const projects: Project[] = [
     solution:
       "Engineered a TypeScript + Next.js App Router platform with service-specific landing pages, motion choreography, and quote request flows.",
     results: [
-      "98/100 Lighthouse Performance score",
-      "38% lift in qualified B2B project enquiries",
-      "Zero-downtime Netlify CI/CD deployments",
+      "Service-specific landing pages for web and app solutions",
+      "Structured B2B project quote workflow",
+      "Automated Netlify CI/CD deployments",
     ],
     techStack: ["Next.js", "React.js", "TypeScript", "Tailwind CSS", "Motion"],
     featured: false,
@@ -146,8 +146,8 @@ export const projects: Project[] = [
     solution:
       "Built a lightweight, server-rendered Next.js content platform with optimized typography, fast navigation, and SEO-friendly article URLs.",
     results: [
-      "Sub-second article load times globally",
-      "3x growth in organic search impressions",
+      "Lightweight server-rendered article pages",
+      "SEO-friendly maritime news and route structure",
       "Clean, distraction-free mobile reading experience",
     ],
     techStack: ["Next.js", "TypeScript", "Tailwind CSS", "SEO", "Netlify"],
