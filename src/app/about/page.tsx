@@ -17,24 +17,12 @@ export default function AboutPage() {
       <Breadcrumbs items={[{ label: "About", href: "/about" }]} />
 
       <div className="max-w-3xl">
-        <h1 className="font-display text-4xl font-bold text-white sm:text-5xl">
+        <h1 className="font-display text-4xl font-bold text-[#F8FAFC] sm:text-5xl">
           About {companyInfo.name}
         </h1>
-        <p className="mt-4 text-lg leading-relaxed text-slate-300">
-          {companyInfo.description}
+        <p className="mt-4 text-lg leading-relaxed text-[#B8C2CE]">
+          We design and develop digital products that help businesses build a stronger online presence and improve everyday operations. Based in Jaipur, Rajasthan, India, we work directly with business owners, startups, healthcare clinics, schools, and growing enterprises.
         </p>
-      </div>
-
-      <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        {companyInfo.stats.map((stat) => (
-          <div
-            key={stat.label}
-            className="rounded-2xl border border-slate-800 bg-slate-900/40 p-6"
-          >
-            <p className="text-3xl font-bold text-sky-400">{stat.value}</p>
-            <p className="mt-1 text-sm text-slate-400">{stat.label}</p>
-          </div>
-        ))}
       </div>
 
       <div className="mt-16">

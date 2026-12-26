@@ -98,29 +98,25 @@ export default function HomePage() {
       <section className="relative border-b border-[#243044] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-[#101827] via-[#060B16] to-[#060B16]">
         <div className="mx-auto grid max-w-[1360px] items-center gap-12 px-4 py-14 sm:px-6 md:py-20 lg:grid-cols-12 lg:px-8 lg:py-24">
           <div className="space-y-6 lg:col-span-6">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#243044] bg-[#101827] px-3.5 py-1.5 text-xs font-medium text-[#38BDF8]">
-              <Sparkles className="h-3.5 w-3.5 text-[#FF9D24]" />
-              Websites • Interactive 3D • CRM &amp; SaaS • Mobile Apps
-            </div>
-            <h1 className="font-display text-4xl font-bold leading-[1.08] tracking-tight text-[#F8FAFC] sm:text-5xl lg:text-[60px]">
-              Digital Experiences. Built for Business Growth.
+            <h1 className="font-display text-[clamp(2.125rem,4.5vw,3.75rem)] font-bold leading-[1.12] tracking-tight text-[#F8FAFC]">
+              Websites and Software That Work for Your Business
             </h1>
-            <p className="max-w-xl text-base leading-relaxed text-[#A1ADBE] sm:text-lg">
-              We design and develop premium websites, interactive 3D experiences and custom software that help ambitious businesses grow.
+            <p className="max-w-xl text-base leading-[1.65] text-[#B8C2CE] sm:text-[17px]">
+              We design and develop websites, mobile applications and custom software that help businesses attract customers, simplify operations and grow with confidence.
             </p>
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <Link
                 href="/get-a-quote"
-                className="inline-flex items-center gap-2 rounded-xl bg-[#FF9D24] px-6 py-3.5 text-sm font-semibold text-[#111827] transition-all hover:bg-[#ffb04d]"
+                className="inline-flex min-h-[46px] items-center gap-2 rounded-lg bg-[#FF9F24] px-6 py-3 text-sm font-semibold text-[#111827] transition-colors hover:bg-[#FFB347]"
               >
-                Start a Project
+                Discuss Your Project
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
                 href="/portfolio"
-                className="inline-flex items-center gap-2 rounded-xl border border-[#243044] bg-[#101827] px-6 py-3.5 text-sm font-semibold text-[#F8FAFC] transition-all hover:border-[#38BDF8]/60"
+                className="inline-flex min-h-[46px] items-center gap-2 rounded-lg border border-[#263140] bg-[#101722] px-6 py-3 text-sm font-semibold text-[#F8FAFC] transition-colors hover:border-[#94A3B8]"
               >
-                Explore Our Work
+                View Our Work
               </Link>
             </div>
           </div>
@@ -631,37 +627,43 @@ export default function HomePage() {
 
       {/* 12. Final CTA */}
       <section className="mx-auto max-w-[1360px] px-4 pb-20 sm:px-6 lg:px-8">
-        <div className="rounded-3xl border border-[#243044] bg-[#101827] p-8 text-center sm:p-14">
-          <h2 className="font-display text-3xl font-bold text-[#F8FAFC] sm:text-4xl lg:text-5xl">
-            Have a Project in Mind? Let&apos;s Build It.
+        <div className="rounded-2xl border border-[#263140] bg-[#101722] p-8 text-center sm:p-14">
+          <h2 className="font-display text-3xl font-bold text-[#F8FAFC] sm:text-4xl lg:text-[44px]">
+            Let&apos;s Build Something That Works for Your Business
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-base text-[#A1ADBE]">
-            Start with a free 30-minute technical consultation, estimate your project cost, or request a free website audit.
+          <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-[#B8C2CE]">
+            Whether you need a new website, mobile application or custom business software, tell us what you have in mind and we can discuss your requirements.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link
               href="/get-a-quote"
-              className="rounded-xl bg-[#FF9D24] px-6 py-3.5 text-sm font-semibold text-[#111827] hover:bg-[#ffb04d]"
+              className="inline-flex min-h-[46px] items-center rounded-lg bg-[#FF9F24] px-6 py-3 text-sm font-semibold text-[#111827] hover:bg-[#FFB347]"
             >
-              Start a Project
+              Get a Project Quote
+            </Link>
+            <Link
+              href="/consultation"
+              className="inline-flex min-h-[46px] items-center rounded-lg border border-[#263140] bg-[#090E18] px-6 py-3 text-sm font-semibold text-[#F8FAFC] hover:border-[#94A3B8]"
+            >
+              Book a Consultation
             </Link>
             <Link
               href="/project-estimator"
-              className="rounded-xl border border-[#243044] bg-[#060B16] px-6 py-3.5 text-sm font-semibold text-[#F8FAFC] hover:border-[#FF9D24] hover:text-[#FF9D24]"
+              className="inline-flex min-h-[46px] items-center rounded-lg border border-[#263140] bg-[#090E18] px-6 py-3 text-sm font-semibold text-[#B8C2CE] hover:text-[#F8FAFC]"
             >
-              Estimate Project Cost
+              Project Estimator
             </Link>
             <Link
               href="/free-website-audit"
-              className="rounded-xl border border-[#243044] bg-[#060B16] px-6 py-3.5 text-sm font-semibold text-[#F8FAFC] hover:border-[#38BDF8]"
+              className="inline-flex min-h-[46px] items-center rounded-lg border border-[#263140] bg-[#090E18] px-6 py-3 text-sm font-semibold text-[#B8C2CE] hover:text-[#F8FAFC]"
             >
-              Free Website Audit
+              Website Audit
             </Link>
             <a
               href={`mailto:${contactInfo.email}`}
-              className="inline-flex items-center gap-2 rounded-xl border border-[#243044] bg-[#060B16] px-6 py-3.5 text-sm font-semibold text-[#38BDF8] hover:border-[#38BDF8]"
+              className="inline-flex min-h-[46px] items-center gap-2 rounded-lg border border-[#263140] bg-[#090E18] px-6 py-3 text-sm font-semibold text-[#F8FAFC] hover:border-[#94A3B8]"
             >
-              <Mail className="h-4 w-4" />
+              <Mail className="h-4 w-4 text-[#FF9F24]" />
               {contactInfo.email}
             </a>
           </div>

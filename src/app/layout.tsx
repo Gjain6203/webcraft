@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans, Space_Grotesk } from "next/font/google";
+import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -7,13 +7,6 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
 import { FloatingEnquiry } from "@/components/ui/FloatingEnquiry";
 import { SITE_URL, companyInfo, contactInfo } from "@/data";
-
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-space-grotesk",
-  weight: ["500", "600", "700"],
-  display: "swap",
-});
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -71,8 +64,8 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" className={`${spaceGrotesk.variable} ${jakarta.variable} dark`}>
-      <body className="min-h-screen bg-[#060B16] font-sans text-[#F8FAFC] antialiased selection:bg-[#FF9D24]/30 selection:text-[#F8FAFC]">
+    <html lang="en" className={`${jakarta.variable} dark`}>
+      <body className="min-h-screen bg-[#090E18] font-sans text-[#B8C2CE] antialiased selection:bg-[#FF9F24]/30 selection:text-[#F8FAFC]">
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-[#FF9D24] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#111827]"
