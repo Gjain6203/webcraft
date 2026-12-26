@@ -13,6 +13,10 @@ export const metadata = buildMetadata({
 });
 
 export default function BlogPage() {
+  const sortedPosts = [...blogPosts].sort(
+    (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
+  );
+
   return (
     <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
       <Breadcrumbs items={[{ label: "Blog", href: "/blog" }]} />
@@ -27,7 +31,7 @@ export default function BlogPage() {
       </div>
 
       <div className="mt-12 grid gap-8 md:grid-cols-3">
-        {blogPosts.map((post) => (
+        {sortedPosts.map((post) => (
           <Link
             key={post.slug}
             href={`/blog/${post.slug}`}
@@ -46,7 +50,13 @@ export default function BlogPage() {
               </p>
             </div>
             <div className="mt-6 flex items-center justify-between border-t border-slate-800/80 pt-4 text-xs text-slate-400">
-              <span>{post.publishedAt}</span>
+              <span>
+                {new Date(post.publishedAt).toLocaleDateString("en-IN", {
+                  day: "numeric",
+                  month: "short",
+                  year: "numeric",
+                })}
+              </span>
               <span className="inline-flex items-center gap-1 font-medium text-sky-400">
                 Read Article <ArrowRight className="h-3.5 w-3.5" />
               </span>
