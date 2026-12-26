@@ -4,11 +4,11 @@ export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || "https://webcraft05.netlify.app";
 
 export const companyInfo: CompanyInfo = {
-  name: "Webcraft.in",
-  legalName: "Webcraft Digital Solutions",
+  name: "Webcraft05",
+  legalName: "Webcraft05 Digital Solutions",
   tagline: "Engineering High-Conversion Web Experiences & Scalable Digital Products",
   description:
-    "Webcraft.in is a modern web engineering studio specializing in Next.js, TypeScript, interactive 3D experiences, and high-performance full-stack applications for ambitious brands.",
+    "Webcraft05 is a modern web engineering studio specializing in Next.js, TypeScript, interactive 3D experiences, and high-performance full-stack applications for ambitious brands.",
   domain: "https://webcraft05.netlify.app",
   foundedYear: 2021,
   stats: [

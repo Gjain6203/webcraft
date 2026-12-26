@@ -31,8 +31,8 @@ export function buildMetadata({
     title,
     description,
     keywords: [
-      "Webcraft.in",
-      "Webcraft Jaipur",
+      "Webcraft05",
+      "Webcraft05 Jaipur",
       "web development company in Jaipur",
       "Next.js development",
       "React.js agency",
