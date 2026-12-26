@@ -25,7 +25,19 @@ export default function AboutPage() {
         </p>
       </div>
 
-      <div className="mt-16">
+      <div className="mt-12 rounded-2xl border border-[#263140] bg-[#101722]/60 p-6 sm:p-8">
+        <h2 className="font-display text-2xl font-bold text-[#F8FAFC]">
+          What We Build &amp; Who We Serve
+        </h2>
+        <p className="mt-3 text-sm leading-relaxed text-[#B8C2CE] sm:text-base">
+          We work with small and medium businesses, startups, real estate developers, hospitals, doctors, schools, transport companies, and e-commerce brands. Our core capabilities cover custom business websites, interactive 3D websites, mobile applications (Flutter &amp; React Native), CRM &amp; ERP software, and technical SEO.
+        </p>
+        <p className="mt-3 text-sm leading-relaxed text-[#B8C2CE] sm:text-base">
+          From initial requirement discovery to deployment and post-launch maintenance, we focus on clear communication, maintainable code, and practical business outcomes.
+        </p>
+      </div>
+
+      <div className="mt-14">
         <h2 className="font-display text-2xl font-bold text-white sm:text-3xl">
           Our Engineering Principles
         </h2>

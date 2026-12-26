@@ -41,7 +41,7 @@ export default async function ServiceDetailPage({ params }: Props) {
     description: service.description,
     provider: {
       "@type": "Organization",
-      name: "Webcraft.in",
+      name: "Webcraft05",
       url: SITE_URL,
     },
     url: `${SITE_URL}/services/${service.slug}`,
@@ -119,11 +119,11 @@ export default async function ServiceDetailPage({ params }: Props) {
 
       {/* SEO-Rich Overview & Process */}
       <section className="mt-12 space-y-6 rounded-2xl border border-slate-800 bg-slate-900/30 p-6 sm:p-8">
-        <h2 className="font-display text-2xl font-bold text-white">
-          Why Choose Webcraft.in for {service.shortTitle}?
+        <h2 className="font-display text-2xl font-bold text-[#F8FAFC]">
+          Why Choose Webcraft05 for {service.shortTitle}?
         </h2>
-        <p className="text-sm leading-relaxed text-slate-300 sm:text-base">
-          At Webcraft.in (based in Jaipur, Rajasthan, serving clients across India and worldwide), we engineer {service.title.toLowerCase()} solutions built for speed, search engine visibility, and real business conversions. Every build follows clean TypeScript architecture, mobile-first responsive design, and Core Web Vitals best practices.
+        <p className="text-sm leading-relaxed text-[#B8C2CE] sm:text-base">
+          At Webcraft05 (based in Jaipur, Rajasthan, serving clients across India), we engineer {service.title.toLowerCase()} solutions built for speed, search engine visibility, and real business enquiries. Every build follows clean TypeScript architecture, mobile-first responsive design, and Core Web Vitals best practices.
         </p>
         <div className="grid gap-4 pt-2 sm:grid-cols-3">
           <div className="rounded-xl border border-slate-800 bg-slate-950/80 p-4">
