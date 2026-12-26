@@ -6,6 +6,8 @@ import { SITE_URL, getProductBySlug, getProductImage, softwareProducts } from "@
 import { buildMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { getPageContent } from "@/data/webcraft-page-content";
+import { PageContentRenderer } from "@/components/content/PageContentRenderer";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -142,28 +144,19 @@ export default async function ProductDetailPage({ params }: Props) {
         </div>
       </div>
 
-      <section className="mt-10 rounded-2xl border border-[#263140] bg-[#101722]/60 p-6 sm:p-8">
-        <h2 className="font-display text-xl font-bold text-[#F8FAFC]">
-          How {product.name} Helps Your Business
-        </h2>
-        <p className="mt-3 text-sm leading-relaxed text-[#B8C2CE]">
-          {product.overview}
-        </p>
-        <div className="mt-6 grid gap-4 sm:grid-cols-2">
-          <div className="rounded-xl border border-[#263140] bg-[#090E18] p-4">
-            <h3 className="text-sm font-semibold text-[#FF9F24]">Customization &amp; Deployment</h3>
-            <p className="mt-1.5 text-xs leading-relaxed text-[#B8C2CE]">
-              We customize modules, branding, and user roles to match your organization&apos;s exact workflow before deployment.
-            </p>
-          </div>
-          <div className="rounded-xl border border-[#263140] bg-[#090E18] p-4">
-            <h3 className="text-sm font-semibold text-[#38BDF8]">Training &amp; Ongoing Support</h3>
-            <p className="mt-1.5 text-xs leading-relaxed text-[#B8C2CE]">
-              Includes team onboarding, documentation, and ongoing technical support as your business grows.
-            </p>
-          </div>
-        </div>
-      </section>
+      {(() => {
+        const content = getPageContent(`/products/${product.slug}`);
+        if (content && content.mode === "update") {
+          return (
+            <PageContentRenderer
+              sections={content.sections}
+              faqs={content.faqs}
+              relatedRoutes={content.relatedRoutes}
+            />
+          );
+        }
+        return null;
+      })()}
     </div>
   );
 }

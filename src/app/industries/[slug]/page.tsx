@@ -4,6 +4,8 @@ import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { getIndustryBySlug, industries } from "@/data";
 import { buildMetadata } from "@/lib/seo";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
+import { getPageContent } from "@/data/webcraft-page-content";
+import { PageContentRenderer } from "@/components/content/PageContentRenderer";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -90,31 +92,19 @@ export default async function IndustryDetailPage({ params }: Props) {
         </Link>
       </div>
 
-      <section className="mt-10 rounded-2xl border border-[#263140] bg-[#101722]/60 p-6">
-        <h2 className="font-display text-lg font-semibold text-[#F8FAFC]">
-          Recommended Services &amp; Products for {industry.name}
-        </h2>
-        <div className="mt-4 flex flex-wrap gap-3">
-          <Link
-            href="/services/custom-website-development"
-            className="rounded-lg border border-[#263140] bg-[#090E18] px-4 py-2 text-xs font-semibold text-[#F8FAFC] hover:border-[#FF9F24]"
-          >
-            Custom Website Development
-          </Link>
-          <Link
-            href="/services/full-stack-apis"
-            className="rounded-lg border border-[#263140] bg-[#090E18] px-4 py-2 text-xs font-semibold text-[#F8FAFC] hover:border-[#FF9F24]"
-          >
-            Custom Software &amp; CRM
-          </Link>
-          <Link
-            href="/products"
-            className="rounded-lg border border-[#263140] bg-[#090E18] px-4 py-2 text-xs font-semibold text-[#38BDF8] hover:border-[#38BDF8]"
-          >
-            Explore Software Products
-          </Link>
-        </div>
-      </section>
+      {(() => {
+        const content = getPageContent(`/industries/${industry.slug}`);
+        if (content && content.mode === "update") {
+          return (
+            <PageContentRenderer
+              sections={content.sections}
+              faqs={content.faqs}
+              relatedRoutes={content.relatedRoutes}
+            />
+          );
+        }
+        return null;
+      })()}
     </div>
   );
 }
