@@ -5,6 +5,7 @@ import {
   industries,
   projects,
   services,
+  softwareProducts,
 } from "@/data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -15,6 +16,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/services",
     "/industries",
     "/portfolio",
+    "/products",
+    "/project-estimator",
+    "/free-website-audit",
     "/blog",
     "/about",
     "/contact",
@@ -50,6 +54,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.75,
   }));
 
+  const productRoutes = softwareProducts.map((product) => ({
+    url: `${SITE_URL}/products/${product.slug}`,
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  }));
+
   const blogRoutes = blogPosts.map((post) => ({
     url: `${SITE_URL}/blog/${post.slug}`,
     lastModified: new Date(post.publishedAt),
@@ -62,6 +73,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...serviceRoutes,
     ...industryRoutes,
     ...projectRoutes,
+    ...productRoutes,
     ...blogRoutes,
   ];
 }

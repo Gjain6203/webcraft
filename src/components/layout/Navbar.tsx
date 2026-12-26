@@ -41,6 +41,7 @@ const topLinks = [
   { label: "Home", href: "/" },
   { label: "Industries", href: "/industries" },
   { label: "Our Work", href: "/portfolio" },
+  { label: "Products", href: "/products" },
   { label: "Insights", href: "/blog" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },

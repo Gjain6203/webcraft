@@ -9,7 +9,8 @@ export type NetlifyFormName =
   | "contact-enquiry"
   | "project-enquiry"
   | "quote-request"
-  | "consultation-request";
+  | "consultation-request"
+  | "website-audit";
 
 export interface FormField {
   name: string;
@@ -81,6 +82,7 @@ export function NetlifyForm({ formName, submitLabel, fields }: NetlifyFormProps)
         "project-enquiry": "contact_form_submit",
         "quote-request": "quote_form_submit",
         "consultation-request": "consultation_form_submit",
+        "website-audit": "website_audit_submit",
       };
       trackEvent(eventMap[formName]);
       router.push(`/thank-you?type=${encodeURIComponent(formName)}`);
