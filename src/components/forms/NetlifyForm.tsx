@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { useRouter } from "next/navigation";
 import { AlertCircle, Loader2, Send } from "lucide-react";
+import { trackEvent } from "@/components/analytics/GoogleAnalytics";
 
 export type NetlifyFormName =
   | "contact-enquiry"
@@ -74,7 +75,14 @@ export function NetlifyForm({ formName, submitLabel, fields }: NetlifyFormProps)
         throw new Error(`Submission failed (${response.status})`);
       }
 
-      // Only redirect to thank-you page on confirmed successful submission
+      // Only track & redirect to thank-you page on confirmed successful submission
+      const eventMap: Record<NetlifyFormName, string> = {
+        "contact-enquiry": "contact_form_submit",
+        "project-enquiry": "contact_form_submit",
+        "quote-request": "quote_form_submit",
+        "consultation-request": "consultation_form_submit",
+      };
+      trackEvent(eventMap[formName]);
       router.push(`/thank-you?type=${encodeURIComponent(formName)}`);
     } catch {
       setError(

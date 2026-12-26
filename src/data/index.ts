@@ -4,4 +4,5 @@ export * from "./industries";
 export * from "./portfolio";
 export * from "./blog";
 export * from "./faqs";
+export * from "./products";
 
