@@ -22,7 +22,7 @@ export function FloatingEnquiry() {
         type="button"
         onClick={() => setOpen(true)}
         aria-label="Open quick enquiry form"
-        className="fixed bottom-10 right-5 z-40 inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#FF9D24] text-[#111827] shadow-xl shadow-[#FF9D24]/25 transition-transform hover:scale-105 hover:bg-[#ffb04d] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8] sm:bottom-12 sm:right-6"
+        className="fixed bottom-20 right-5 z-40 inline-flex h-14 w-14 items-center justify-center rounded-full bg-[#FF9D24] text-[#111827] shadow-xl shadow-[#FF9D24]/25 transition-transform hover:scale-105 hover:bg-[#ffb04d] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8] sm:bottom-24 sm:right-6"
       >
         <MessageSquare className="h-6 w-6" />
       </button>
