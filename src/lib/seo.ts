@@ -33,21 +33,7 @@ export function buildMetadata({
   return {
     title: cleanTitle,
     description,
-    keywords: [
-      "Webcraft05",
-      "Webcraft05 Jaipur",
-      "web development company in Jaipur",
-      "Next.js development",
-      "React.js agency",
-      "Three.js 3D websites",
-      "Hospital website development",
-      "Doctor website design",
-      "School CRM software",
-      "Transport SaaS platform",
-      "Flutter app development",
-      "Custom website development",
-      ...keywords,
-    ],
+    ...(keywords.length > 0 ? { keywords } : {}),
     alternates: {
       canonical: url,
     },

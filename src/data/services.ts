@@ -135,7 +135,7 @@ export const services: Service[] = [
     slug: "performance-seo-audits",
     title: "Performance & Technical SEO Audits",
     shortTitle: "Performance & SEO",
-    tagline: "Turn sluggish sites into 98+ Lighthouse performers that rank and convert.",
+    tagline: "Improve website loading speed, mobile usability, and technical SEO for a better customer experience.",
     description:
       "We diagnose bundle bloat, render-blocking scripts, and technical SEO gaps—implementing concrete fixes that boost organic traffic and lower bounce rates.",
     icon: "Gauge",
