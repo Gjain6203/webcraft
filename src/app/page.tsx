@@ -308,11 +308,8 @@ export default function HomePage() {
       <section className="mx-auto max-w-[1360px] px-4 py-16 sm:px-6 md:py-24 lg:px-8">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-widest text-[#FF9D24]">
+            <h2 className="font-display text-3xl font-bold text-[#F8FAFC] sm:text-4xl">
               Our Software Products
-            </p>
-            <h2 className="mt-2 font-display text-3xl font-bold text-[#F8FAFC] sm:text-4xl">
-              Business-Ready CRM, ERP &amp; SaaS Platforms
             </h2>
           </div>
           <Link
@@ -501,11 +498,8 @@ export default function HomePage() {
       <section className="bg-[#F5F5F1] text-[#111827]">
         <div className="mx-auto max-w-[1360px] px-4 py-16 sm:px-6 md:py-24 lg:px-8">
           <div className="max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-widest text-[#d97706]">
-              Why Webcraft05
-            </p>
-            <h2 className="mt-2 font-display text-3xl font-bold text-[#111827] sm:text-4xl">
-              Built for Clarity, Speed &amp; Long-Term Reliability
+            <h2 className="font-display text-3xl font-bold text-[#111827] sm:text-4xl">
+              Why Businesses Choose Webcraft05
             </h2>
           </div>
 
@@ -569,11 +563,8 @@ export default function HomePage() {
         <div className="mx-auto max-w-[1360px] px-4 py-16 sm:px-6 md:py-24 lg:px-8">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-widest text-[#FF9D24]">
-                Latest Insights
-              </p>
-              <h2 className="mt-2 font-display text-3xl font-bold text-[#F8FAFC] sm:text-4xl">
-                Engineering &amp; Growth Articles
+              <h2 className="font-display text-3xl font-bold text-[#F8FAFC] sm:text-4xl">
+                Insights &amp; Resources
               </h2>
             </div>
             <Link

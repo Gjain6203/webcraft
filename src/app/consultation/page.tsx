@@ -35,7 +35,10 @@ export default async function ConsultationPage({
         submitLabel="Book Free Consultation"
         initialValues={
           params.product
-            ? { message: `Requesting a demo for: ${params.product}` }
+            ? {
+                topic: "Software Product Demo",
+                message: `Requesting a demo for: ${params.product}`,
+              }
             : {}
         }
         fields={[
@@ -57,10 +60,16 @@ export default async function ConsultationPage({
             type: "select",
             required: true,
             options: [
-              "New Website / Redesign",
-              "Interactive 3D & Motion",
-              "Core Web Vitals & SEO",
-              "Phase 2 Backend & API Architecture",
+              "Website Development",
+              "Website Redesign",
+              "Interactive 3D Website",
+              "Mobile App Development",
+              "CRM & ERP Development",
+              "Custom Software Development",
+              "Software Product Demo",
+              "E-commerce Development",
+              "SEO & Performance",
+              "Other Requirements",
             ],
           },
           { name: "message", label: "Anything we should prepare?", type: "textarea", placeholder: "Share your current URL or key questions..." },

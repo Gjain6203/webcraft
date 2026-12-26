@@ -8,7 +8,7 @@ export const companyInfo: CompanyInfo = {
   legalName: "Webcraft05 Digital Solutions",
   tagline: "Engineering High-Conversion Web Experiences & Scalable Digital Products",
   description:
-    "Webcraft05 is a modern web engineering studio specializing in Next.js, TypeScript, interactive 3D experiences, and high-performance full-stack applications for ambitious brands.",
+    "Webcraft05 develops websites, mobile applications and custom business software for startups, small businesses and growing companies.",
   domain: "https://webcraft05.netlify.app",
   foundedYear: 2021,
   stats: [

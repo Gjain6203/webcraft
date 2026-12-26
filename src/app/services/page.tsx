@@ -19,8 +19,8 @@ export default function ServicesPage() {
       <Breadcrumbs items={[{ label: "Services", href: "/services" }]} />
 
       <div className="max-w-3xl">
-        <h1 className="font-display text-4xl font-bold text-white sm:text-5xl">
-          Our Engineering & Design Services
+        <h1 className="font-display text-4xl font-bold text-[#F8FAFC] sm:text-5xl">
+          Website, App &amp; Software Development Services
         </h1>
         <p className="mt-4 text-lg text-slate-300">
           From sub-second Next.js marketing sites to interactive 3D product showcases and full-stack Node.js architectures.
