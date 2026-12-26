@@ -26,6 +26,42 @@ export const services: Service[] = [
         "Custom Next.js App Router and TypeScript web development for high-speed, SEO-optimized digital products.",
       keywords: ["Next.js development", "React agency India", "TypeScript web apps"],
     },
+    ctaLabel: "Discuss Your Next.js Project",
+    relatedLinks: [
+      { label: "Custom Website Development", href: "/services/custom-website-development" },
+      { label: "Performance & SEO Audits", href: "/services/performance-seo-audits" },
+    ],
+    sections: [
+      {
+        heading: "When Next.js makes sense",
+        body: "Next.js is a useful option for websites that need public content alongside dynamic features, such as a product catalog, knowledge hub, enquiry flow or customer dashboard. It allows public pages to be rendered in a search-friendly way while interactive components handle the actions users perform in the browser.",
+      },
+      {
+        heading: "What we can build",
+        bullets: [
+          "Business websites with reusable layouts, service pages and content sections.",
+          "Product websites, landing pages and marketing sites with structured navigation.",
+          "Web applications with authenticated dashboards, API integration and role-based interfaces.",
+          "Existing React website upgrades, with attention to route migration and metadata.",
+          "Search-ready page templates, image handling and performance improvements.",
+        ],
+      },
+      {
+        heading: "Development approach",
+        body: "We map pages and user journeys first, then choose rendering and caching strategies that fit each route. We organize shared components and typed data, connect agreed APIs, and test forms and responsive behavior. For existing projects, we assess compatibility before changing the framework or dependencies.",
+      },
+      {
+        heading: "Launch and maintenance",
+        body: "We discuss deployment options, environment configuration, redirect requirements and handover before launch. Post-launch work can include content updates, feature additions and performance monitoring.",
+      },
+    ],
+    faqs: [
+      { question: "Can you migrate an existing React site?", answer: "Yes, after reviewing dependencies, routes, authentication and deployment requirements." },
+      { question: "Will Next.js automatically improve rankings?", answer: "No. Rendering, content quality, crawlability and actual user experience still matter." },
+      { question: "Can I use Netlify?", answer: "Yes, subject to the features and runtime requirements of the project." },
+      { question: "Can you integrate my current backend?", answer: "We can assess available APIs, authentication and data formats." },
+      { question: "Do you provide ongoing updates?", answer: "Maintenance can be included in the agreed scope." },
+    ],
   },
   {
     slug: "interactive-3d-webgl",

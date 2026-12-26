@@ -51,6 +51,20 @@ export interface Service {
     description: string;
     keywords: string[];
   };
+  sections?: {
+    heading: string;
+    body?: string;
+    bullets?: string[];
+  }[];
+  faqs?: {
+    question: string;
+    answer: string;
+  }[];
+  ctaLabel?: string;
+  relatedLinks?: {
+    label: string;
+    href: string;
+  }[];
 }
 
 export interface Industry {
