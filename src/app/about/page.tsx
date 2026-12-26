@@ -21,7 +21,7 @@ export default function AboutPage() {
           About {companyInfo.name}
         </h1>
         <p className="mt-4 text-lg leading-relaxed text-[#B8C2CE]">
-          We design and develop digital products that help businesses build a stronger online presence and improve everyday operations. Based in Jaipur, Rajasthan, India, we work directly with business owners, startups, healthcare clinics, schools, and growing enterprises.
+          Webcraft05 is a website development and software solutions business based in Jaipur, Rajasthan. We work with businesses to understand their digital requirements and develop websites, applications and software that support their day-to-day operations.
         </p>
       </div>
 

@@ -91,7 +91,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "hospital-and-doctor-website-design-patient-bookings",
-    title: "Hospital & Doctor Website Design: How Clinics Get 3x More Patient Bookings",
+    title: "How a Doctor & Hospital Website Can Improve Appointment Enquiries",
     excerpt:
       "A practical guide to building trust-first healthcare websites with doctor directories, treatment pages, and mobile appointment booking.",
     content: [

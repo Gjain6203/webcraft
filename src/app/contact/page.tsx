@@ -19,11 +19,11 @@ export default function ContactPage() {
 
       <div className="grid gap-12 lg:grid-cols-12">
         <div className="space-y-6 lg:col-span-5">
-          <h1 className="font-display text-4xl font-bold text-white">
-            Let&apos;s Build Something Exceptional
+          <h1 className="font-display text-4xl font-bold text-[#F8FAFC]">
+            Let&apos;s Discuss Your Project
           </h1>
-          <p className="text-base text-slate-300">
-            Have a question or want to discuss a new digital product? Send us a message and our engineering team will respond within 24 hours.
+          <p className="text-base text-[#B8C2CE]">
+            Tell us what you would like to build, improve or automate. We can discuss your requirements and recommend a suitable development approach for your business.
           </p>
 
           <div className="space-y-4 rounded-2xl border border-slate-800 bg-slate-900/40 p-6 text-sm text-slate-300">
