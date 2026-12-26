@@ -234,6 +234,29 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 5. Agency Showreel */}
+      <section className="mx-auto max-w-[1360px] px-4 pt-16 sm:px-6 md:pt-24 lg:px-8">
+        <div className="mb-8 max-w-2xl">
+          <p className="text-xs font-semibold uppercase tracking-widest text-[#FF9D24]">
+            Agency Showreel
+          </p>
+          <h2 className="mt-2 font-display text-3xl font-bold text-[#F8FAFC] sm:text-4xl">
+            Websites, 3D Experiences &amp; Custom Software in Motion
+          </h2>
+        </div>
+        <div className="overflow-hidden rounded-2xl border border-[#243044] bg-[#060B16]">
+          <video
+            className="aspect-video w-full object-cover"
+            controls
+            playsInline
+            preload="none"
+            poster="/images/hero/hero-digital-experience.webp"
+          >
+            <source src="/videos/showreel/webcraft-showreel.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </section>
+
       {/* 5. Software Products */}
       <section className="mx-auto max-w-[1360px] px-4 py-16 sm:px-6 md:py-24 lg:px-8">
         <div className="max-w-3xl">
