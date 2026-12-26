@@ -25,6 +25,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: SITE_URL,
   },
+  icons: {
+    icon: "/logo.jpg",
+    shortcut: "/logo.jpg",
+    apple: "/logo.jpg",
+  },
   verification: {
     google: "gTUwCPJmrtjAGU--FneL2x5vzuAb1SArn_YYa1kard8",
   },
