@@ -118,7 +118,7 @@ export const projects: Project[] = [
     category: "SaaS & Agency",
     industry: "SaaS & Technology",
     summary:
-      "High-conversion corporate website for a technology agency showcasing web, mobile app, and cloud services with interactive UI and fast edge delivery.",
+      "Corporate website for a technology agency showcasing web, mobile app, and cloud services with interactive UI and fast edge delivery.",
     challenge:
       "Needed a modern, authoritative web presence to communicate full-stack engineering capabilities and capture B2B leads.",
     solution:

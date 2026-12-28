@@ -23,7 +23,7 @@ export default function ServicesPage() {
           Website, App &amp; Software Development Services
         </h1>
         <p className="mt-4 text-lg text-slate-300">
-          From sub-second Next.js marketing sites to interactive 3D product showcases and full-stack Node.js architectures.
+          From fast Next.js marketing sites to interactive 3D product showcases and full-stack Node.js architectures.
         </p>
       </div>
 

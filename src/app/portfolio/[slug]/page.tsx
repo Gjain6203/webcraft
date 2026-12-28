@@ -84,7 +84,7 @@ export default async function ProjectDetailPage({ params }: Props) {
       </div>
 
       <div className="mt-8 rounded-2xl border border-slate-800 bg-slate-900/40 p-6">
-        <h2 className="text-lg font-semibold text-white">Measurable Results</h2>
+        <h2 className="text-lg font-semibold text-white">Key Project Features</h2>
         <ul className="mt-4 grid gap-3 sm:grid-cols-3">
           {project.results.map((result) => (
             <li

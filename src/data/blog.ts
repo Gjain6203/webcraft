@@ -5,7 +5,7 @@ export const blogPosts: BlogPost[] = [
     slug: "why-nextjs-app-router-wins-for-seo-and-speed",
     title: "Why Next.js App Router Wins for SEO & Core Web Vitals in 2026",
     excerpt:
-      "How Server Components, streaming SSR, and edge caching on Netlify deliver sub-second page loads and higher organic rankings.",
+      "How Server Components, streaming SSR, and edge caching on Netlify support fast page loads and stronger organic visibility.",
     content: [
       "Modern search engines reward websites that deliver meaningful content immediately without forcing the browser to download megabytes of client-side JavaScript. In 2026, Google's ranking systems place heavy emphasis on Core Web Vitals—specifically Largest Contentful Paint (LCP), Interaction to Next Paint (INP), and Cumulative Layout Shift (CLS).",
       "1. Why Traditional Client-Side React Apps Struggle With SEO: Traditional Single Page Applications (SPAs) ship an empty HTML shell and rely on the user's device to download, parse, and execute large JavaScript bundles before rendering content. This delays First Contentful Paint and often causes indexing inconsistencies.",
@@ -180,7 +180,7 @@ export const blogPosts: BlogPost[] = [
       "A complete roadmap for businesses in India planning custom websites, interactive 3D experiences, CRM/SaaS platforms, and mobile apps for 2027.",
     content: [
       "As businesses enter 2027, digital presence is no longer just about having an online brochure. Customers compare speed, design quality, mobile usability, and trust within seconds of landing on your website. Whether you run a hospital, school, real estate firm, transport fleet, or D2C brand, your digital architecture directly determines your lead flow and brand authority.",
-      "1. Custom Websites vs Generic Templates: Generic templates often ship bloated JavaScript, slow mobile load times, and poor Core Web Vitals. A custom Next.js App Router website built with TypeScript and Tailwind CSS delivers sub-second page loads, clean semantic HTML, and tailored conversion flows designed specifically for your audience.",
+      "1. Custom Websites vs Generic Templates: Generic templates often ship bloated JavaScript, slow mobile load times, and poor Core Web Vitals. A custom Next.js App Router website built with TypeScript and Tailwind CSS delivers fast page loads, clean semantic HTML, and clear user flows designed specifically for your audience.",
       "2. Interactive 3D Websites That Balance Visuals & Speed: Three.js and React Three Fiber allow brands to showcase products, architectural spaces, and technology visually. By lazy-loading 3D canvases, clamping device pixel ratios for mobile GPUs, and providing static fallbacks, you get smooth visuals without blocking initial page rendering.",
       "3. Custom CRM, ERP & SaaS Platforms for Operational Scale: Growing businesses quickly outgrow spreadsheets. Custom School CRMs, Transport & Logistics SaaS (FleetPro), Real Estate CRMs, and Task Management systems centralize leads, billing, GST invoicing, and team workflows—giving you full data ownership without per-user SaaS lock-in.",
       "4. Cross-Platform Mobile Apps (Flutter & React Native): Reaching customers on Android and iOS from a single codebase reduces development time while delivering smooth native-like performance, push notifications, and secure REST API integration.",

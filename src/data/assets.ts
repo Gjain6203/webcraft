@@ -36,7 +36,7 @@ export const SERVICE_IMAGES: Record<string, { src: string; alt: string }> = {
   },
   "ecommerce-platforms": {
     src: "/images/services/ecommerce-development.webp",
-    alt: "High-conversion e-commerce storefront on desktop and mobile",
+    alt: "Modern e-commerce storefront on desktop and mobile",
   },
   "full-stack-apis": {
     src: "/images/services/crm-erp.webp",

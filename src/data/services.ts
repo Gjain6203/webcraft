@@ -5,7 +5,7 @@ export const services: Service[] = [
     slug: "nextjs-web-development",
     title: "Next.js & React Web Development",
     shortTitle: "Next.js Development",
-    tagline: "Blazing-fast, SEO-first web applications built on the modern React ecosystem.",
+    tagline: "Fast, SEO-friendly web applications built on the modern React ecosystem.",
     description:
       "We architect production-grade Next.js App Router applications with TypeScript, server-side rendering, and edge caching—delivering instant page loads and top-tier search rankings.",
     icon: "Code2",
@@ -189,7 +189,7 @@ export const services: Service[] = [
   },
   {
     slug: "ecommerce-platforms",
-    title: "High-Conversion E-Commerce Platforms",
+    title: "Custom E-Commerce Platforms",
     shortTitle: "E-Commerce",
     tagline: "Headless storefronts engineered for speed, trust, and higher average order value.",
     description:

@@ -6,7 +6,7 @@ export const SITE_URL =
 export const companyInfo: CompanyInfo = {
   name: "Webcraft05",
   legalName: "Webcraft05 Digital Solutions",
-  tagline: "Engineering High-Conversion Web Experiences & Scalable Digital Products",
+  tagline: "Websites, Mobile Apps & Custom Business Software Built for Growth",
   description:
     "Webcraft05 develops websites, mobile applications and custom business software for startups, small businesses and growing companies.",
   domain: "https://webcraft05.netlify.app",
@@ -20,12 +20,12 @@ export const companyInfo: CompanyInfo = {
     {
       title: "Performance First",
       description:
-        "Every millisecond matters. We engineer sub-second page loads, optimized bundles, and Core Web Vitals that convert.",
+        "We focus on fast loading speeds, clean asset optimization, and strong Core Web Vitals for every device.",
     },
     {
       title: "Design-Led Engineering",
       description:
-        "We bridge the gap between studio-grade aesthetics, fluid motion, and rock-solid TypeScript architecture.",
+        "We combine thoughtful visual design, smooth interactions, and maintainable TypeScript architecture.",
     },
     {
       title: "Future-Ready Architecture",

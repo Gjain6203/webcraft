@@ -14,7 +14,7 @@ export const industries: Industry[] = [
     ],
     solutions: [
       "Interactive 3D & live sandbox product walkthroughs",
-      "Sub-second Next.js marketing pages with A/B-ready sections",
+      "Fast Next.js marketing pages with clear product messaging",
       "Unified SEO-first content architecture",
     ],
     metrics: [
